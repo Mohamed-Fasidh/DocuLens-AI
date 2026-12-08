@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "Q001",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the origin of Earth's name?",
+    "document": "earth.txt",
+    "evidence": "Germanic",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.257,
+    "retrieved_ids": [
+      "earth:0",
+      "earth:239",
+      "mars:473"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q002",
+    "language": "EN",
+    "category": "factual",
+    "question": "When did life begin in Earth's oceans?",
+    "document": "earth.txt",
+    "evidence": "3.8 billion",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.515,
+    "retrieved_ids": [
+      "earth:467",
+      "earth:2833",
+      "earth:7063"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q003",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's equatorial diameter in kilometers?",
+    "document": "earth.txt",
+    "evidence": "12,756",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.624,
+    "retrieved_ids": [
+      "earth:703",
+      "earth:5418",
+      "earth:5180"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q004",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's average distance from the Sun in kilometers?",
+    "document": "earth.txt",
+    "evidence": "150 million",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.005,
+    "retrieved_ids": [
+      "earth:938",
+      "mars:1177",
+      "earth:3310"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q005",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Earth?",
+    "document": "earth.txt",
+    "evidence": "eight minutes",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.038,
+    "retrieved_ids": [
+      "earth:1176",
+      "earth:1413",
+      "mars:1177"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q006",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many hours does Earth take to rotate?",
+    "document": "earth.txt",
+    "evidence": "23.9",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.219,
+    "retrieved_ids": [
+      "earth:1413",
+      "earth:1176",
+      "moon:1180"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q007",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many days does Earth take to orbit the Sun?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.746,
+    "retrieved_ids": [
+      "earth:1413",
+      "earth:1176",
+      "moon:1892"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q008",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's axial tilt?",
+    "document": "earth.txt",
+    "evidence": "23.4",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": false,
+    "reciprocal_rank": 0,
+    "retrieval_ms": 6.698,
+    "retrieved_ids": [
+      "mars:1884",
+      "earth:4945",
+      "mars:1650"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q009",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's surface is ocean?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.507,
+    "retrieved_ids": [
+      "earth:5180",
+      "earth:5418",
+      "earth:4712"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q010",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is nitrogen?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.804,
+    "retrieved_ids": [
+      "earth:5887",
+      "earth:5653",
+      "mars:4713"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q011",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is oxygen?",
+    "document": "earth.txt",
+    "evidence": "21%",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.134,
+    "retrieved_ids": [
+      "earth:5887",
+      "earth:5653",
+      "earth:5180"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q012",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is Earth's mantle in kilometers?",
+    "document": "earth.txt",
+    "evidence": "2,900",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.318,
+    "retrieved_ids": [
+      "earth:4242",
+      "earth:4712",
+      "moon:2835"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q013",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average depth of Earth's oceans in kilometers?",
+    "document": "earth.txt",
+    "evidence": "3.6 kilometers",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.35,
+    "retrieved_ids": [
+      "earth:5418",
+      "earth:5180",
+      "earth:938"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q014",
+    "language": "EN",
+    "category": "factual",
+    "question": "What atmospheric gases are present besides nitrogen and oxygen?",
+    "document": "earth.txt",
+    "evidence": "argon",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.323,
+    "retrieved_ids": [
+      "earth:5887",
+      "mars:4713",
+      "mars:4947"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q015",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does Mars appear red?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 5.037,
+    "retrieved_ids": [
+      "mars:4240",
+      "mars:711",
+      "mars:4478"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q016",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the radius of Mars in kilometers?",
+    "document": "mars.txt",
+    "evidence": "3,390",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.252,
+    "retrieved_ids": [
+      "mars:940",
+      "mars:1177",
+      "mars:4478"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q017",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Mars?",
+    "document": "mars.txt",
+    "evidence": "13 minutes",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.947,
+    "retrieved_ids": [
+      "mars:1415",
+      "mars:1177",
+      "earth:1176"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q018",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is one rotation of Mars?",
+    "document": "mars.txt",
+    "evidence": "24.6 hours",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.053,
+    "retrieved_ids": [
+      "mars:1415",
+      "mars:1650",
+      "mars:1177"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q019",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days make a Martian year?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.647,
+    "retrieved_ids": [
+      "mars:1650",
+      "mars:1415",
+      "mars:1884"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q020",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the axial tilt of Mars?",
+    "document": "mars.txt",
+    "evidence": "25 degrees",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 5.796,
+    "retrieved_ids": [
+      "mars:1884",
+      "mars:1650",
+      "mars:4947"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q021",
+    "language": "EN",
+    "category": "factual",
+    "question": "What are the names of Mars's two moons?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.813,
+    "retrieved_ids": [
+      "mars:2587",
+      "moon:235",
+      "mars:2824"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q022",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon is larger and closer to Mars?",
+    "document": "mars.txt",
+    "evidence": "Phobos",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.513,
+    "retrieved_ids": [
+      "mars:2824",
+      "mars:1415",
+      "mars:940"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q023",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon appears smoother?",
+    "document": "mars.txt",
+    "evidence": "Deimos",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.735,
+    "retrieved_ids": [
+      "mars:1415",
+      "mars:3062",
+      "mars:1650"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q024",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern spring on Mars?",
+    "document": "mars.txt",
+    "evidence": "194 sols",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.167,
+    "retrieved_ids": [
+      "mars:2118",
+      "mars:2351",
+      "mars:1415"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q025",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern winter on Mars?",
+    "document": "mars.txt",
+    "evidence": "154 sols",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.363,
+    "retrieved_ids": [
+      "mars:2118",
+      "mars:2351",
+      "mars:1884"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q026",
+    "language": "EN",
+    "category": "factual",
+    "question": "What gases dominate the Martian atmosphere?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.841,
+    "retrieved_ids": [
+      "mars:4713",
+      "mars:4947",
+      "mars:5657"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q027",
+    "language": "EN",
+    "category": "factual",
+    "question": "Does Mars currently have a global magnetic field?",
+    "document": "mars.txt",
+    "evidence": "no global magnetic field",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.724,
+    "retrieved_ids": [
+      "mars:5894",
+      "mars:5657",
+      "moon:5438"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q028",
+    "language": "EN",
+    "category": "factual",
+    "question": "What was the Moon called in Latin?",
+    "document": "moon.txt",
+    "evidence": "Luna",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.733,
+    "retrieved_ids": [
+      "moon:235",
+      "moon:0",
+      "mars:2587"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q029",
+    "language": "EN",
+    "category": "factual",
+    "question": "Who discovered four moons orbiting Jupiter in 1610?",
+    "document": "moon.txt",
+    "evidence": "Galileo Galilei",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.245,
+    "retrieved_ids": [
+      "moon:235",
+      "moon:0",
+      "mars:2587"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q030",
+    "language": "EN",
+    "category": "factual",
+    "question": "Where are the highest concentrations of lunar water ice?",
+    "document": "moon.txt",
+    "evidence": "darkened craters",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.219,
+    "retrieved_ids": [
+      "moon:472",
+      "earth:5418",
+      "moon:3305"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q031",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average Earth-Moon distance in kilometers?",
+    "document": "moon.txt",
+    "evidence": "384,400",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.531,
+    "retrieved_ids": [
+      "earth:3310",
+      "moon:948",
+      "earth:938"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q032",
+    "language": "EN",
+    "category": "factual",
+    "question": "How quickly is the Moon moving away from Earth each year?",
+    "document": "moon.txt",
+    "evidence": "an inch",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.16,
+    "retrieved_ids": [
+      "moon:948",
+      "moon:1180",
+      "earth:3310"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q033",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does the same hemisphere of the Moon face Earth?",
+    "document": "moon.txt",
+    "evidence": "synchronous rotation",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.373,
+    "retrieved_ids": [
+      "moon:1180",
+      "moon:1653",
+      "moon:1417"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q034",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days does the Moon take to complete an orbit?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.317,
+    "retrieved_ids": [
+      "earth:1413",
+      "moon:1892",
+      "earth:2833"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q035",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is the Moon's near-side crust in kilometers?",
+    "document": "moon.txt",
+    "evidence": "40 kilometers",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.449,
+    "retrieved_ids": [
+      "moon:2598",
+      "moon:3073",
+      "moon:2835"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q036",
+    "language": "EN",
+    "category": "factual",
+    "question": "How wide is Tycho Crater in kilometers?",
+    "document": "moon.txt",
+    "evidence": "85 kilometers",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.639,
+    "retrieved_ids": [
+      "moon:3781",
+      "earth:4242",
+      "moon:3542"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q037",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the powdery material covering the lunar surface called?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.772,
+    "retrieved_ids": [
+      "moon:4020",
+      "moon:3781",
+      "moon:3305"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q038",
+    "language": "EN",
+    "category": "factual",
+    "question": "How does lunar surface gravity compare with Earth's?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.962,
+    "retrieved_ids": [
+      "moon:4728",
+      "moon:2598",
+      "moon:4490"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q039",
+    "language": "EN",
+    "category": "factual",
+    "question": "What temperature can the Moon reach in full sunlight in Celsius?",
+    "document": "moon.txt",
+    "evidence": "127 degrees Celsius",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.326,
+    "retrieved_ids": [
+      "moon:4963",
+      "moon:5202",
+      "moon:1653"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q040",
+    "language": "EN",
+    "category": "factual",
+    "question": "How strong is the Moon's present magnetic field?",
+    "document": "moon.txt",
+    "evidence": "very weak magnetic field",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.35,
+    "retrieved_ids": [
+      "moon:5438",
+      "mars:5894",
+      "earth:6124"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q041",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் வளிமண்டலத்தில் நைட்ரஜன் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 16.029,
+    "retrieved_ids": [
+      "earth:5887",
+      "earth:5180",
+      "earth:5653"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q042",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமி சூரியனைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.276,
+    "retrieved_ids": [
+      "earth:1413",
+      "moon:1892",
+      "earth:2833"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q043",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.738,
+    "retrieved_ids": [
+      "earth:5180",
+      "earth:4712",
+      "earth:5418"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q044",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாயின் இரண்டு நிலவுகளின் பெயர்கள் என்ன?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.286,
+    "retrieved_ids": [
+      "mars:2587",
+      "moon:235",
+      "mars:237"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q045",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் ஏன் சிவப்பாக உள்ளது?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 9.855,
+    "retrieved_ids": [
+      "mars:4240",
+      "mars:4478",
+      "mars:711"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q046",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் ஒரு ஆண்டு எத்தனை பூமி நாட்கள்?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.898,
+    "retrieved_ids": [
+      "mars:1650",
+      "mars:1415",
+      "mars:2118"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q047",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் வளிமண்டலத்தில் உள்ள முக்கிய வாயு என்ன?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 15.37,
+    "retrieved_ids": [
+      "mars:4713",
+      "mars:4947",
+      "mars:5657"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q048",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 300,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": false,
+    "reciprocal_rank": 0,
+    "retrieval_ms": 14.998,
+    "retrieved_ids": [
+      "moon:709",
+      "moon:5438",
+      "moon:2598"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q049",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலா பூமியைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.941,
+    "retrieved_ids": [
+      "moon:1892",
+      "earth:1413",
+      "earth:2833"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q050",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் மேற்பரப்பில் உள்ள தூசியின் பெயர் என்ன?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 300,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 13.615,
+    "retrieved_ids": [
+      "moon:4020",
+      "moon:0",
+      "moon:3073"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q001",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the origin of Earth's name?",
+    "document": "earth.txt",
+    "evidence": "Germanic",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.787,
+    "retrieved_ids": [
+      "earth:0",
+      "earth:239",
+      "moon:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q002",
+    "language": "EN",
+    "category": "factual",
+    "question": "When did life begin in Earth's oceans?",
+    "document": "earth.txt",
+    "evidence": "3.8 billion",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.055,
+    "retrieved_ids": [
+      "earth:467",
+      "earth:7063",
+      "earth:3526"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q003",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's equatorial diameter in kilometers?",
+    "document": "earth.txt",
+    "evidence": "12,756",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.756,
+    "retrieved_ids": [
+      "earth:703",
+      "earth:5418",
+      "mars:4478"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q004",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's average distance from the Sun in kilometers?",
+    "document": "earth.txt",
+    "evidence": "150 million",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.276,
+    "retrieved_ids": [
+      "earth:938",
+      "mars:1177",
+      "earth:3310"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q005",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Earth?",
+    "document": "earth.txt",
+    "evidence": "eight minutes",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.059,
+    "retrieved_ids": [
+      "earth:1176",
+      "mars:1177",
+      "earth:2833"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q006",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many hours does Earth take to rotate?",
+    "document": "earth.txt",
+    "evidence": "23.9",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 10.482,
+    "retrieved_ids": [
+      "earth:1413",
+      "mars:1415",
+      "earth:7063"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q007",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many days does Earth take to orbit the Sun?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.521,
+    "retrieved_ids": [
+      "earth:1413",
+      "moon:1892",
+      "mars:1415"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q008",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's axial tilt?",
+    "document": "earth.txt",
+    "evidence": "23.4",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 10.475,
+    "retrieved_ids": [
+      "mars:1884",
+      "mars:1650",
+      "earth:1652"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q009",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's surface is ocean?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.915,
+    "retrieved_ids": [
+      "earth:5180",
+      "earth:5418",
+      "earth:4712"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q010",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is nitrogen?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 10.896,
+    "retrieved_ids": [
+      "earth:5653",
+      "earth:5887",
+      "mars:4713"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q011",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is oxygen?",
+    "document": "earth.txt",
+    "evidence": "21%",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.563,
+    "retrieved_ids": [
+      "earth:5653",
+      "earth:5887",
+      "mars:4478"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q012",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is Earth's mantle in kilometers?",
+    "document": "earth.txt",
+    "evidence": "2,900",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 10.007,
+    "retrieved_ids": [
+      "earth:4242",
+      "earth:4712",
+      "mars:3768"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q013",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average depth of Earth's oceans in kilometers?",
+    "document": "earth.txt",
+    "evidence": "3.6 kilometers",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 10.005,
+    "retrieved_ids": [
+      "earth:5418",
+      "earth:5180",
+      "earth:4480"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q014",
+    "language": "EN",
+    "category": "factual",
+    "question": "What atmospheric gases are present besides nitrogen and oxygen?",
+    "document": "earth.txt",
+    "evidence": "argon",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 9.795,
+    "retrieved_ids": [
+      "mars:4713",
+      "earth:5887",
+      "earth:5653"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q015",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does Mars appear red?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 7.617,
+    "retrieved_ids": [
+      "mars:4478",
+      "mars:4240",
+      "mars:711"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q016",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the radius of Mars in kilometers?",
+    "document": "mars.txt",
+    "evidence": "3,390",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.642,
+    "retrieved_ids": [
+      "mars:940",
+      "moon:2835",
+      "mars:1177"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q017",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Mars?",
+    "document": "mars.txt",
+    "evidence": "13 minutes",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 10.326,
+    "retrieved_ids": [
+      "mars:1177",
+      "earth:1176",
+      "mars:1415"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q018",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is one rotation of Mars?",
+    "document": "mars.txt",
+    "evidence": "24.6 hours",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.752,
+    "retrieved_ids": [
+      "mars:1415",
+      "mars:1650",
+      "earth:1176"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q019",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days make a Martian year?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 10.885,
+    "retrieved_ids": [
+      "mars:1650",
+      "mars:1415",
+      "earth:1413"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q020",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the axial tilt of Mars?",
+    "document": "mars.txt",
+    "evidence": "25 degrees",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.413,
+    "retrieved_ids": [
+      "mars:1884",
+      "mars:1650",
+      "mars:2118"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q021",
+    "language": "EN",
+    "category": "factual",
+    "question": "What are the names of Mars's two moons?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.226,
+    "retrieved_ids": [
+      "mars:2587",
+      "mars:2351",
+      "mars:3062"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q022",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon is larger and closer to Mars?",
+    "document": "mars.txt",
+    "evidence": "Phobos",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.341,
+    "retrieved_ids": [
+      "mars:2824",
+      "mars:1415",
+      "mars:1650"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q023",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon appears smoother?",
+    "document": "mars.txt",
+    "evidence": "Deimos",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.708,
+    "retrieved_ids": [
+      "mars:1415",
+      "mars:3062",
+      "mars:1650"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q024",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern spring on Mars?",
+    "document": "mars.txt",
+    "evidence": "194 sols",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.454,
+    "retrieved_ids": [
+      "mars:2118",
+      "mars:2351",
+      "mars:5422"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q025",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern winter on Mars?",
+    "document": "mars.txt",
+    "evidence": "154 sols",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 7.477,
+    "retrieved_ids": [
+      "mars:2118",
+      "mars:2351",
+      "mars:5422"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q026",
+    "language": "EN",
+    "category": "factual",
+    "question": "What gases dominate the Martian atmosphere?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.352,
+    "retrieved_ids": [
+      "mars:4713",
+      "mars:4947",
+      "mars:5657"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q027",
+    "language": "EN",
+    "category": "factual",
+    "question": "Does Mars currently have a global magnetic field?",
+    "document": "mars.txt",
+    "evidence": "no global magnetic field",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.407,
+    "retrieved_ids": [
+      "mars:5894",
+      "moon:5438",
+      "mars:5657"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q028",
+    "language": "EN",
+    "category": "factual",
+    "question": "What was the Moon called in Latin?",
+    "document": "moon.txt",
+    "evidence": "Luna",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.207,
+    "retrieved_ids": [
+      "moon:235",
+      "moon:4020",
+      "moon:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q029",
+    "language": "EN",
+    "category": "factual",
+    "question": "Who discovered four moons orbiting Jupiter in 1610?",
+    "document": "moon.txt",
+    "evidence": "Galileo Galilei",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.483,
+    "retrieved_ids": [
+      "moon:235",
+      "moon:0",
+      "mars:2587"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q030",
+    "language": "EN",
+    "category": "factual",
+    "question": "Where are the highest concentrations of lunar water ice?",
+    "document": "moon.txt",
+    "evidence": "darkened craters",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.745,
+    "retrieved_ids": [
+      "moon:472",
+      "earth:5418",
+      "moon:4020"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q031",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average Earth-Moon distance in kilometers?",
+    "document": "moon.txt",
+    "evidence": "384,400",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 6.862,
+    "retrieved_ids": [
+      "earth:938",
+      "earth:3310",
+      "moon:948"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q032",
+    "language": "EN",
+    "category": "factual",
+    "question": "How quickly is the Moon moving away from Earth each year?",
+    "document": "moon.txt",
+    "evidence": "an inch",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.575,
+    "retrieved_ids": [
+      "moon:948",
+      "moon:1180",
+      "earth:3310"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q033",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does the same hemisphere of the Moon face Earth?",
+    "document": "moon.txt",
+    "evidence": "synchronous rotation",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.971,
+    "retrieved_ids": [
+      "moon:1180",
+      "moon:1417",
+      "moon:1653"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q034",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days does the Moon take to complete an orbit?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.791,
+    "retrieved_ids": [
+      "earth:1413",
+      "moon:1892",
+      "moon:2125"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q035",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is the Moon's near-side crust in kilometers?",
+    "document": "moon.txt",
+    "evidence": "40 kilometers",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.757,
+    "retrieved_ids": [
+      "moon:3073",
+      "earth:4242",
+      "moon:2835"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q036",
+    "language": "EN",
+    "category": "factual",
+    "question": "How wide is Tycho Crater in kilometers?",
+    "document": "moon.txt",
+    "evidence": "85 kilometers",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.251,
+    "retrieved_ids": [
+      "moon:3781",
+      "moon:3542",
+      "earth:4242"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q037",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the powdery material covering the lunar surface called?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.099,
+    "retrieved_ids": [
+      "moon:4020",
+      "moon:3781",
+      "moon:2598"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q038",
+    "language": "EN",
+    "category": "factual",
+    "question": "How does lunar surface gravity compare with Earth's?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.34,
+    "retrieved_ids": [
+      "moon:4728",
+      "moon:4490",
+      "moon:2598"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q039",
+    "language": "EN",
+    "category": "factual",
+    "question": "What temperature can the Moon reach in full sunlight in Celsius?",
+    "document": "moon.txt",
+    "evidence": "127 degrees Celsius",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.022,
+    "retrieved_ids": [
+      "moon:4963",
+      "moon:1653",
+      "mars:5186"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q040",
+    "language": "EN",
+    "category": "factual",
+    "question": "How strong is the Moon's present magnetic field?",
+    "document": "moon.txt",
+    "evidence": "very weak magnetic field",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.099,
+    "retrieved_ids": [
+      "moon:5438",
+      "mars:5894",
+      "earth:6124"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q041",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் வளிமண்டலத்தில் நைட்ரஜன் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 16.054,
+    "retrieved_ids": [
+      "earth:5887",
+      "earth:5653",
+      "earth:5418"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q042",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமி சூரியனைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.13,
+    "retrieved_ids": [
+      "earth:1413",
+      "moon:1892",
+      "earth:2833"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q043",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.69,
+    "retrieved_ids": [
+      "earth:5180",
+      "earth:4712",
+      "mars:4478"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q044",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாயின் இரண்டு நிலவுகளின் பெயர்கள் என்ன?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.546,
+    "retrieved_ids": [
+      "mars:2587",
+      "moon:0",
+      "moon:235"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q045",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் ஏன் சிவப்பாக உள்ளது?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 10.023,
+    "retrieved_ids": [
+      "mars:711",
+      "mars:4478",
+      "mars:473"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q046",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் ஒரு ஆண்டு எத்தனை பூமி நாட்கள்?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 13.195,
+    "retrieved_ids": [
+      "mars:1650",
+      "mars:1415",
+      "mars:2118"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q047",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் வளிமண்டலத்தில் உள்ள முக்கிய வாயு என்ன?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 15.345,
+    "retrieved_ids": [
+      "mars:4713",
+      "mars:5657",
+      "mars:4947"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q048",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": false,
+    "reciprocal_rank": 0,
+    "retrieval_ms": 16.294,
+    "retrieved_ids": [
+      "moon:709",
+      "moon:5438",
+      "moon:948"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q049",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலா பூமியைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 13.695,
+    "retrieved_ids": [
+      "moon:1892",
+      "earth:1413",
+      "moon:2125"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q050",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் மேற்பரப்பில் உள்ள தூசியின் பெயர் என்ன?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 300,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 14.328,
+    "retrieved_ids": [
+      "moon:0",
+      "moon:4020",
+      "mars:4713"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q001",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the origin of Earth's name?",
+    "document": "earth.txt",
+    "evidence": "Germanic",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.737,
+    "retrieved_ids": [
+      "earth:0",
+      "earth:3680",
+      "mars:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q002",
+    "language": "EN",
+    "category": "factual",
+    "question": "When did life begin in Earth's oceans?",
+    "document": "earth.txt",
+    "evidence": "3.8 billion",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.998,
+    "retrieved_ids": [
+      "earth:0",
+      "earth:1469",
+      "earth:3680"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q003",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's equatorial diameter in kilometers?",
+    "document": "earth.txt",
+    "evidence": "12,756",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.142,
+    "retrieved_ids": [
+      "earth:732",
+      "earth:5154",
+      "earth:4419"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q004",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's average distance from the Sun in kilometers?",
+    "document": "earth.txt",
+    "evidence": "150 million",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.026,
+    "retrieved_ids": [
+      "earth:732",
+      "moon:5134",
+      "earth:1469"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q005",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Earth?",
+    "document": "earth.txt",
+    "evidence": "eight minutes",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.351,
+    "retrieved_ids": [
+      "earth:1469",
+      "earth:732",
+      "earth:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q006",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many hours does Earth take to rotate?",
+    "document": "earth.txt",
+    "evidence": "23.9",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.198,
+    "retrieved_ids": [
+      "earth:1469",
+      "earth:732",
+      "earth:3680"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q007",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many days does Earth take to orbit the Sun?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.321,
+    "retrieved_ids": [
+      "earth:1469",
+      "earth:732",
+      "mars:1476"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q008",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's axial tilt?",
+    "document": "earth.txt",
+    "evidence": "23.4",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 6.151,
+    "retrieved_ids": [
+      "earth:4419",
+      "earth:5154",
+      "earth:1469"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q009",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's surface is ocean?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.329,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:4419",
+      "earth:3680"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q010",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is nitrogen?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 8.103,
+    "retrieved_ids": [
+      "earth:5887",
+      "earth:5154",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q011",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is oxygen?",
+    "document": "earth.txt",
+    "evidence": "21%",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.715,
+    "retrieved_ids": [
+      "earth:5887",
+      "earth:5154",
+      "moon:5134"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q012",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is Earth's mantle in kilometers?",
+    "document": "earth.txt",
+    "evidence": "2,900",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.629,
+    "retrieved_ids": [
+      "earth:4419",
+      "earth:3680",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q013",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average depth of Earth's oceans in kilometers?",
+    "document": "earth.txt",
+    "evidence": "3.6 kilometers",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.161,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:4419",
+      "earth:2941"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q014",
+    "language": "EN",
+    "category": "factual",
+    "question": "What atmospheric gases are present besides nitrogen and oxygen?",
+    "document": "earth.txt",
+    "evidence": "argon",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.876,
+    "retrieved_ids": [
+      "earth:5887",
+      "mars:4423",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q015",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does Mars appear red?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 4.678,
+    "retrieved_ids": [
+      "mars:0",
+      "mars:4423",
+      "mars:3686"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q016",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the radius of Mars in kilometers?",
+    "document": "mars.txt",
+    "evidence": "3,390",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.712,
+    "retrieved_ids": [
+      "mars:737",
+      "mars:3686",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q017",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Mars?",
+    "document": "mars.txt",
+    "evidence": "13 minutes",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 5.57,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:737",
+      "mars:5158"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q018",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is one rotation of Mars?",
+    "document": "mars.txt",
+    "evidence": "24.6 hours",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.44,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:737",
+      "mars:5158"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q019",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days make a Martian year?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.87,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:737",
+      "mars:5158"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q020",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the axial tilt of Mars?",
+    "document": "mars.txt",
+    "evidence": "25 degrees",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.711,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:5158",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q021",
+    "language": "EN",
+    "category": "factual",
+    "question": "What are the names of Mars's two moons?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.268,
+    "retrieved_ids": [
+      "mars:2213",
+      "moon:3666",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q022",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon is larger and closer to Mars?",
+    "document": "mars.txt",
+    "evidence": "Phobos",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.709,
+    "retrieved_ids": [
+      "mars:2213",
+      "mars:5158",
+      "mars:737"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q023",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon appears smoother?",
+    "document": "mars.txt",
+    "evidence": "Deimos",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 5.576,
+    "retrieved_ids": [
+      "mars:4423",
+      "moon:2205",
+      "mars:2948"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q024",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern spring on Mars?",
+    "document": "mars.txt",
+    "evidence": "194 sols",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 5.174,
+    "retrieved_ids": [
+      "mars:5158",
+      "mars:1476",
+      "mars:2213"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q025",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern winter on Mars?",
+    "document": "mars.txt",
+    "evidence": "154 sols",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 5.069,
+    "retrieved_ids": [
+      "mars:5158",
+      "mars:1476",
+      "mars:2213"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q026",
+    "language": "EN",
+    "category": "factual",
+    "question": "What gases dominate the Martian atmosphere?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.456,
+    "retrieved_ids": [
+      "mars:4423",
+      "mars:5158",
+      "mars:2948"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q027",
+    "language": "EN",
+    "category": "factual",
+    "question": "Does Mars currently have a global magnetic field?",
+    "document": "mars.txt",
+    "evidence": "no global magnetic field",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.642,
+    "retrieved_ids": [
+      "mars:5894",
+      "mars:5158",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q028",
+    "language": "EN",
+    "category": "factual",
+    "question": "What was the Moon called in Latin?",
+    "document": "moon.txt",
+    "evidence": "Luna",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 4.951,
+    "retrieved_ids": [
+      "moon:0",
+      "mars:2213",
+      "moon:3666"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q029",
+    "language": "EN",
+    "category": "factual",
+    "question": "Who discovered four moons orbiting Jupiter in 1610?",
+    "document": "moon.txt",
+    "evidence": "Galileo Galilei",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.95,
+    "retrieved_ids": [
+      "moon:0",
+      "earth:2941",
+      "moon:2934"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q030",
+    "language": "EN",
+    "category": "factual",
+    "question": "Where are the highest concentrations of lunar water ice?",
+    "document": "moon.txt",
+    "evidence": "darkened craters",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.811,
+    "retrieved_ids": [
+      "moon:2934",
+      "moon:0",
+      "moon:3666"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q031",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average Earth-Moon distance in kilometers?",
+    "document": "moon.txt",
+    "evidence": "384,400",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.18,
+    "retrieved_ids": [
+      "moon:731",
+      "earth:2941",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q032",
+    "language": "EN",
+    "category": "factual",
+    "question": "How quickly is the Moon moving away from Earth each year?",
+    "document": "moon.txt",
+    "evidence": "an inch",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.208,
+    "retrieved_ids": [
+      "moon:731",
+      "earth:2205",
+      "earth:1469"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q033",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does the same hemisphere of the Moon face Earth?",
+    "document": "moon.txt",
+    "evidence": "synchronous rotation",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": false,
+    "reciprocal_rank": 0,
+    "retrieval_ms": 6.469,
+    "retrieved_ids": [
+      "earth:2205",
+      "moon:1466",
+      "moon:4404"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q034",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days does the Moon take to complete an orbit?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.269,
+    "retrieved_ids": [
+      "earth:1469",
+      "moon:1466",
+      "earth:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q035",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is the Moon's near-side crust in kilometers?",
+    "document": "moon.txt",
+    "evidence": "40 kilometers",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.317,
+    "retrieved_ids": [
+      "moon:2934",
+      "moon:731",
+      "moon:3666"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q036",
+    "language": "EN",
+    "category": "factual",
+    "question": "How wide is Tycho Crater in kilometers?",
+    "document": "moon.txt",
+    "evidence": "85 kilometers",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.685,
+    "retrieved_ids": [
+      "moon:3666",
+      "earth:4419",
+      "mars:5894"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q037",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the powdery material covering the lunar surface called?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.817,
+    "retrieved_ids": [
+      "moon:3666",
+      "moon:2934",
+      "moon:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q038",
+    "language": "EN",
+    "category": "factual",
+    "question": "How does lunar surface gravity compare with Earth's?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.196,
+    "retrieved_ids": [
+      "moon:4404",
+      "moon:2934",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q039",
+    "language": "EN",
+    "category": "factual",
+    "question": "What temperature can the Moon reach in full sunlight in Celsius?",
+    "document": "moon.txt",
+    "evidence": "127 degrees Celsius",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.202,
+    "retrieved_ids": [
+      "moon:5134",
+      "mars:5158",
+      "earth:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q040",
+    "language": "EN",
+    "category": "factual",
+    "question": "How strong is the Moon's present magnetic field?",
+    "document": "moon.txt",
+    "evidence": "very weak magnetic field",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 5.677,
+    "retrieved_ids": [
+      "mars:5894",
+      "moon:5134",
+      "moon:2934"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q041",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் வளிமண்டலத்தில் நைட்ரஜன் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 15.307,
+    "retrieved_ids": [
+      "earth:5887",
+      "earth:5154",
+      "earth:3680"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q042",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமி சூரியனைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.22,
+    "retrieved_ids": [
+      "earth:1469",
+      "earth:2205",
+      "moon:1466"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q043",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.431,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:3680",
+      "earth:4419"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q044",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாயின் இரண்டு நிலவுகளின் பெயர்கள் என்ன?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.474,
+    "retrieved_ids": [
+      "mars:2213",
+      "moon:3666",
+      "mars:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q045",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் ஏன் சிவப்பாக உள்ளது?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 9.949,
+    "retrieved_ids": [
+      "mars:0",
+      "mars:3686",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q046",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் ஒரு ஆண்டு எத்தனை பூமி நாட்கள்?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.488,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:5158",
+      "mars:737"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q047",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் வளிமண்டலத்தில் உள்ள முக்கிய வாயு என்ன?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 14.377,
+    "retrieved_ids": [
+      "mars:5158",
+      "mars:3686",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q048",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": false,
+    "reciprocal_rank": 0,
+    "retrieval_ms": 14.123,
+    "retrieved_ids": [
+      "moon:731",
+      "earth:2941",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q049",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலா பூமியைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 800,
+    "mode": "dense",
+    "top1": false,
+    "recall_at_3": false,
+    "reciprocal_rank": 0,
+    "retrieval_ms": 12.727,
+    "retrieved_ids": [
+      "earth:1469",
+      "earth:2205",
+      "earth:2941"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q050",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் மேற்பரப்பில் உள்ள தூசியின் பெயர் என்ன?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 800,
+    "mode": "dense",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 13.207,
+    "retrieved_ids": [
+      "moon:3666",
+      "moon:0",
+      "moon:2934"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q001",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the origin of Earth's name?",
+    "document": "earth.txt",
+    "evidence": "Germanic",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.208,
+    "retrieved_ids": [
+      "earth:0",
+      "moon:0",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q002",
+    "language": "EN",
+    "category": "factual",
+    "question": "When did life begin in Earth's oceans?",
+    "document": "earth.txt",
+    "evidence": "3.8 billion",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.073,
+    "retrieved_ids": [
+      "earth:0",
+      "earth:5154",
+      "earth:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q003",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's equatorial diameter in kilometers?",
+    "document": "earth.txt",
+    "evidence": "12,756",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.81,
+    "retrieved_ids": [
+      "earth:732",
+      "earth:3680",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q004",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's average distance from the Sun in kilometers?",
+    "document": "earth.txt",
+    "evidence": "150 million",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.913,
+    "retrieved_ids": [
+      "earth:732",
+      "moon:731",
+      "mars:737"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q005",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Earth?",
+    "document": "earth.txt",
+    "evidence": "eight minutes",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.563,
+    "retrieved_ids": [
+      "earth:732",
+      "moon:1466",
+      "earth:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q006",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many hours does Earth take to rotate?",
+    "document": "earth.txt",
+    "evidence": "23.9",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.006,
+    "retrieved_ids": [
+      "earth:732",
+      "earth:1469",
+      "mars:1476"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q007",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many days does Earth take to orbit the Sun?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.991,
+    "retrieved_ids": [
+      "earth:1469",
+      "mars:1476",
+      "earth:732"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q008",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's axial tilt?",
+    "document": "earth.txt",
+    "evidence": "23.4",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.4,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:1469",
+      "earth:4419"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q009",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's surface is ocean?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.909,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:4419",
+      "earth:2941"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q010",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is nitrogen?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.983,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:5887",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q011",
+    "language": "EN",
+    "category": "factual",
+    "question": "What percentage of Earth's atmosphere is oxygen?",
+    "document": "earth.txt",
+    "evidence": "21%",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.141,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:5887",
+      "moon:5134"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q012",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is Earth's mantle in kilometers?",
+    "document": "earth.txt",
+    "evidence": "2,900",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.719,
+    "retrieved_ids": [
+      "earth:4419",
+      "earth:3680",
+      "moon:2934"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q013",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average depth of Earth's oceans in kilometers?",
+    "document": "earth.txt",
+    "evidence": "3.6 kilometers",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.308,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:2941",
+      "earth:4419"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q014",
+    "language": "EN",
+    "category": "factual",
+    "question": "What atmospheric gases are present besides nitrogen and oxygen?",
+    "document": "earth.txt",
+    "evidence": "argon",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.697,
+    "retrieved_ids": [
+      "mars:4423",
+      "earth:5887",
+      "earth:5154"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q015",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does Mars appear red?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 4.911,
+    "retrieved_ids": [
+      "mars:4423",
+      "mars:0",
+      "mars:2948"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q016",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the radius of Mars in kilometers?",
+    "document": "mars.txt",
+    "evidence": "3,390",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.746,
+    "retrieved_ids": [
+      "mars:3686",
+      "mars:737",
+      "mars:1476"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q017",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Mars?",
+    "document": "mars.txt",
+    "evidence": "13 minutes",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.847,
+    "retrieved_ids": [
+      "mars:737",
+      "earth:732",
+      "mars:1476"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q018",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is one rotation of Mars?",
+    "document": "mars.txt",
+    "evidence": "24.6 hours",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.715,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:737",
+      "earth:732"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q019",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days make a Martian year?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.003,
+    "retrieved_ids": [
+      "mars:1476",
+      "earth:1469",
+      "mars:3686"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q020",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the axial tilt of Mars?",
+    "document": "mars.txt",
+    "evidence": "25 degrees",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.787,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:4423",
+      "mars:2213"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q021",
+    "language": "EN",
+    "category": "factual",
+    "question": "What are the names of Mars's two moons?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.303,
+    "retrieved_ids": [
+      "mars:2213",
+      "mars:4423",
+      "earth:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q022",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon is larger and closer to Mars?",
+    "document": "mars.txt",
+    "evidence": "Phobos",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.385,
+    "retrieved_ids": [
+      "mars:2213",
+      "mars:1476",
+      "mars:5158"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q023",
+    "language": "EN",
+    "category": "factual",
+    "question": "Which Martian moon appears smoother?",
+    "document": "mars.txt",
+    "evidence": "Deimos",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.819,
+    "retrieved_ids": [
+      "mars:2948",
+      "mars:1476",
+      "mars:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q024",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern spring on Mars?",
+    "document": "mars.txt",
+    "evidence": "194 sols",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 5.967,
+    "retrieved_ids": [
+      "mars:5158",
+      "mars:2213",
+      "mars:737"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q025",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long is northern winter on Mars?",
+    "document": "mars.txt",
+    "evidence": "154 sols",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.514,
+    "retrieved_ids": [
+      "mars:2213",
+      "mars:5158",
+      "mars:737"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q026",
+    "language": "EN",
+    "category": "factual",
+    "question": "What gases dominate the Martian atmosphere?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.741,
+    "retrieved_ids": [
+      "mars:4423",
+      "mars:5158",
+      "mars:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q027",
+    "language": "EN",
+    "category": "factual",
+    "question": "Does Mars currently have a global magnetic field?",
+    "document": "mars.txt",
+    "evidence": "no global magnetic field",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.384,
+    "retrieved_ids": [
+      "mars:5894",
+      "mars:5158",
+      "moon:5134"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q028",
+    "language": "EN",
+    "category": "factual",
+    "question": "What was the Moon called in Latin?",
+    "document": "moon.txt",
+    "evidence": "Luna",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.373,
+    "retrieved_ids": [
+      "moon:0",
+      "moon:3666",
+      "mars:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q029",
+    "language": "EN",
+    "category": "factual",
+    "question": "Who discovered four moons orbiting Jupiter in 1610?",
+    "document": "moon.txt",
+    "evidence": "Galileo Galilei",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.36,
+    "retrieved_ids": [
+      "moon:0",
+      "mars:2213",
+      "earth:2941"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q030",
+    "language": "EN",
+    "category": "factual",
+    "question": "Where are the highest concentrations of lunar water ice?",
+    "document": "moon.txt",
+    "evidence": "darkened craters",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.488,
+    "retrieved_ids": [
+      "moon:0",
+      "moon:3666",
+      "moon:2934"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q031",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the average Earth-Moon distance in kilometers?",
+    "document": "moon.txt",
+    "evidence": "384,400",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.403,
+    "retrieved_ids": [
+      "moon:731",
+      "earth:732",
+      "earth:2941"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q032",
+    "language": "EN",
+    "category": "factual",
+    "question": "How quickly is the Moon moving away from Earth each year?",
+    "document": "moon.txt",
+    "evidence": "an inch",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.317,
+    "retrieved_ids": [
+      "moon:731",
+      "earth:1469",
+      "moon:1466"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q033",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does the same hemisphere of the Moon face Earth?",
+    "document": "moon.txt",
+    "evidence": "synchronous rotation",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.509,
+    "retrieved_ids": [
+      "moon:1466",
+      "moon:731",
+      "moon:4404"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q034",
+    "language": "EN",
+    "category": "factual",
+    "question": "How many Earth days does the Moon take to complete an orbit?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 6.466,
+    "retrieved_ids": [
+      "earth:1469",
+      "moon:1466",
+      "mars:1476"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q035",
+    "language": "EN",
+    "category": "factual",
+    "question": "How thick is the Moon's near-side crust in kilometers?",
+    "document": "moon.txt",
+    "evidence": "40 kilometers",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 7.311,
+    "retrieved_ids": [
+      "moon:2934",
+      "moon:2205",
+      "moon:731"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q036",
+    "language": "EN",
+    "category": "factual",
+    "question": "How wide is Tycho Crater in kilometers?",
+    "document": "moon.txt",
+    "evidence": "85 kilometers",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.826,
+    "retrieved_ids": [
+      "moon:3666",
+      "earth:3680",
+      "mars:3686"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q037",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the powdery material covering the lunar surface called?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.692,
+    "retrieved_ids": [
+      "moon:3666",
+      "moon:0",
+      "moon:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q038",
+    "language": "EN",
+    "category": "factual",
+    "question": "How does lunar surface gravity compare with Earth's?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.392,
+    "retrieved_ids": [
+      "moon:4404",
+      "moon:2205",
+      "earth:2941"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q039",
+    "language": "EN",
+    "category": "factual",
+    "question": "What temperature can the Moon reach in full sunlight in Celsius?",
+    "document": "moon.txt",
+    "evidence": "127 degrees Celsius",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 6.395,
+    "retrieved_ids": [
+      "moon:5134",
+      "mars:5158",
+      "moon:1466"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q040",
+    "language": "EN",
+    "category": "factual",
+    "question": "How strong is the Moon's present magnetic field?",
+    "document": "moon.txt",
+    "evidence": "very weak magnetic field",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 5.679,
+    "retrieved_ids": [
+      "moon:5134",
+      "mars:5894",
+      "mars:5158"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q041",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் வளிமண்டலத்தில் நைட்ரஜன் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 15.588,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:5887",
+      "earth:3680"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q042",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமி சூரியனைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 11.793,
+    "retrieved_ids": [
+      "earth:1469",
+      "moon:1466",
+      "mars:1476"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q043",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.341,
+    "retrieved_ids": [
+      "earth:5154",
+      "earth:4419",
+      "earth:3680"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q044",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாயின் இரண்டு நிலவுகளின் பெயர்கள் என்ன?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 12.324,
+    "retrieved_ids": [
+      "mars:2213",
+      "moon:0",
+      "mars:0"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q045",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் ஏன் சிவப்பாக உள்ளது?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 9.767,
+    "retrieved_ids": [
+      "mars:0",
+      "mars:4423",
+      "mars:3686"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q046",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் ஒரு ஆண்டு எத்தனை பூமி நாட்கள்?",
+    "document": "mars.txt",
+    "evidence": "687",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": true,
+    "recall_at_3": true,
+    "reciprocal_rank": 1.0,
+    "retrieval_ms": 13.065,
+    "retrieved_ids": [
+      "mars:1476",
+      "mars:737",
+      "earth:1469"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q047",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் கிரகத்தின் வளிமண்டலத்தில் உள்ள முக்கிய வாயு என்ன?",
+    "document": "mars.txt",
+    "evidence": "carbon dioxide",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 14.632,
+    "retrieved_ids": [
+      "mars:5158",
+      "mars:0",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q048",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு?",
+    "document": "moon.txt",
+    "evidence": "one-sixth",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.3333333333333333,
+    "retrieval_ms": 14.887,
+    "retrieved_ids": [
+      "moon:731",
+      "earth:2941",
+      "moon:4404"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q049",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலா பூமியைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "moon.txt",
+    "evidence": "27 Earth days",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 13.097,
+    "retrieved_ids": [
+      "earth:1469",
+      "moon:1466",
+      "earth:2205"
+    ],
+    "answer_correct": null
+  },
+  {
+    "id": "Q050",
+    "language": "TA",
+    "category": "factual",
+    "question": "நிலாவின் மேற்பரப்பில் உள்ள தூசியின் பெயர் என்ன?",
+    "document": "moon.txt",
+    "evidence": "lunar regolith",
+    "size": 800,
+    "mode": "hybrid",
+    "top1": false,
+    "recall_at_3": true,
+    "reciprocal_rank": 0.5,
+    "retrieval_ms": 13.546,
+    "retrieved_ids": [
+      "moon:0",
+      "moon:3666",
+      "mars:4423"
+    ],
+    "answer_correct": null
+  }
+]

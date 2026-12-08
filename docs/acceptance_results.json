@@ -1,0 +1,375 @@
+[
+  {
+    "id": "Q001",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the origin of Earth's name?",
+    "document": "earth.txt",
+    "evidence": "Germanic",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "I don't know from these documents",
+    "sources": [],
+    "refused": true,
+    "citation_exact": false,
+    "source_match": false,
+    "expected_evidence_found": false,
+    "structural_pass": false,
+    "error": null,
+    "seconds": 2.474
+  },
+  {
+    "id": "Q002",
+    "language": "EN",
+    "category": "factual",
+    "question": "When did life begin in Earth's oceans?",
+    "document": "earth.txt",
+    "evidence": "3.8 billion",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "Life began in Earth's oceans about 3.8 billion years ago.",
+    "sources": [
+      {
+        "document": "earth.txt",
+        "text": "hat most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining",
+        "offset": 467,
+        "id": "earth:467",
+        "score": 0.8457741737365723,
+        "quote": "Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago."
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 2.9412
+  },
+  {
+    "id": "Q003",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is Earth's equatorial diameter in kilometers?",
+    "document": "earth.txt",
+    "evidence": "12,756",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "Earth's equatorial diameter is 12,756 kilometers.",
+    "sources": [
+      {
+        "document": "earth.txt",
+        "text": "the features of our planet that make it great for sustaining life are changing due to the ongoing effects of climate change .\n\n\nSize and Distance\n\n\nWith an equatorial diameter of 7,926 miles (12,756 kilometers), Earth is the biggest of the terrestrial planets and the fifth largest planet in our",
+        "offset": 703,
+        "id": "earth:703",
+        "score": 0.8843088746070862,
+        "quote": "With an equatorial diameter of 7,926 miles (12,756 kilometers)"
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 1.5273
+  },
+  {
+    "id": "Q015",
+    "language": "EN",
+    "category": "factual",
+    "question": "Why does Mars appear red?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "Mars appears red due to the oxidization, or rusting, of iron in the rocks, regolith (Martian \"soil\"), and dust on the planet, which is also kicked up into the atmosphere.",
+    "sources": [
+      {
+        "document": "mars.txt",
+        "text": "ly many colors. At the surface, we see colors such as brown, gold, and tan. The reason Mars looks reddish is due to oxidization — or rusting — of iron in the rocks, regolith (Martian “soil”), and dust of Mars. This dust gets kicked up into the atmosphere and from a distance makes the planet appear",
+        "offset": 4240,
+        "id": "mars:4240",
+        "score": 0.9008969068527222,
+        "quote": "The reason Mars looks reddish is due to oxidization — or rusting — of iron in the rocks, regolith (Martian “soil”), and dust of Mars. This dust gets kicked up into the atmosphere and from a distance makes the planet appear"
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": false,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 2.1831
+  },
+  {
+    "id": "Q016",
+    "language": "EN",
+    "category": "factual",
+    "question": "What is the radius of Mars in kilometers?",
+    "document": "mars.txt",
+    "evidence": "3,390",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "The radius of Mars is 3,390 kilometers.",
+    "sources": [
+      {
+        "document": "mars.txt",
+        "text": "ago, when Mars was warmer and covered with water.\n\n\nSize and Distance\n\n\nWith a radius of 2,106 miles (3,390 kilometers), Mars is about half the size of Earth. If Earth were the size of a nickel, Mars would be about as big as a raspberry.\n\nFrom an average distance of 142 million miles (228 million",
+        "offset": 940,
+        "id": "mars:940",
+        "score": 0.8779380321502686,
+        "quote": "With a radius of 2,106 miles (3,390 kilometers), Mars is about half the size of Earth."
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 4.1452
+  },
+  {
+    "id": "Q017",
+    "language": "EN",
+    "category": "factual",
+    "question": "How long does sunlight take to reach Mars?",
+    "document": "mars.txt",
+    "evidence": "13 minutes",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "It takes sunlight 13 minutes to travel from the Sun to Mars.",
+    "sources": [
+      {
+        "document": "mars.txt",
+        "text": "\n\nFrom an average distance of 142 million miles (228 million kilometers), Mars is 1.5 astronomical units away from the Sun. One astronomical unit (abbreviated as AU), is the distance from the Sun to Earth. From this distance, it takes sunlight 13 minutes to travel from the Sun to Mars.\n\n\nOrbit and",
+        "offset": 1177,
+        "id": "mars:1177",
+        "score": 0.8974184393882751,
+        "quote": "From this distance, it takes sunlight 13 minutes to travel from the Sun to Mars."
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 4.9832
+  },
+  {
+    "id": "Q028",
+    "language": "EN",
+    "category": "factual",
+    "question": "What was the Moon called in Latin?",
+    "document": "moon.txt",
+    "evidence": "Luna",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "In Latin, the Moon was called Luna.",
+    "sources": [
+      {
+        "document": "moon.txt",
+        "text": "iscovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon",
+        "offset": 235,
+        "id": "moon:235",
+        "score": 0.8688232898712158,
+        "quote": "In Latin, the Moon was called Luna"
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 1.572
+  },
+  {
+    "id": "Q029",
+    "language": "EN",
+    "category": "factual",
+    "question": "Who discovered four moons orbiting Jupiter in 1610?",
+    "document": "moon.txt",
+    "evidence": "Galileo Galilei",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "Galileo Galilei discovered four moons orbiting Jupiter in 1610.",
+    "sources": [
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.8632292747497559,
+        "quote": "Galileo Galilei discovered four moons orbiting Jupiter in 1610."
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 1.8967
+  },
+  {
+    "id": "Q030",
+    "language": "EN",
+    "category": "factual",
+    "question": "Where are the highest concentrations of lunar water ice?",
+    "document": "moon.txt",
+    "evidence": "darkened craters",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "The highest concentrations of lunar water ice are found within darkened craters at the poles.",
+    "sources": [
+      {
+        "document": "moon.txt",
+        "text": "e to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human",
+        "offset": 472,
+        "id": "moon:472",
+        "score": 0.8458257913589478,
+        "quote": "highest concentrations occur within darkened craters at the poles"
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 1.7252
+  },
+  {
+    "id": "Q041",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் வளிமண்டலத்தில் நைட்ரஜன் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "78%",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "பூமியின் வளிமண்டலத்தில் 78% நைட்ரஜன் உள்ளது.",
+    "sources": [
+      {
+        "document": "earth.txt",
+        "text": "gest mountain range is also underwater, at the bottom of the Arctic and Atlantic oceans. It is four times longer than the Andes, Rockies and Himalayas combined.\n\n\nAtmosphere\n\n\nNear the surface, Earth has an atmosphere that consists of 78% nitrogen, 21% oxygen, and 1% other gases such as argon,",
+        "offset": 5653,
+        "id": "earth:5653",
+        "score": 0.8145114183425903,
+        "quote": "Near the surface, Earth has an atmosphere that consists of 78% nitrogen, 21% oxygen, and 1% other gases such as argon,"
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 5.6597
+  },
+  {
+    "id": "Q042",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமி சூரியனைச் சுற்ற எத்தனை நாட்கள் ஆகும்?",
+    "document": "earth.txt",
+    "evidence": "365.25",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "பூமி சூரியனைச் சுற்றி ஒருமுறை வருவதற்கு 365.25 நாட்கள் ஆகும்.",
+    "sources": [
+      {
+        "document": "earth.txt",
+        "text": "s Earth orbits the Sun, it completes one rotation every 23.9 hours. It takes 365.25 days to complete one trip around the Sun. That extra quarter of a day presents a challenge to our calendar system, which counts one year as 365 days. To keep our yearly calendars consistent with our orbit around the",
+        "offset": 1413,
+        "id": "earth:1413",
+        "score": 0.858412504196167,
+        "quote": "It takes 365.25 days to complete one trip around the Sun."
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 4.3281
+  },
+  {
+    "id": "Q043",
+    "language": "TA",
+    "category": "factual",
+    "question": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது?",
+    "document": "earth.txt",
+    "evidence": "71%",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "I don't know from these documents",
+    "sources": [],
+    "refused": true,
+    "citation_exact": false,
+    "source_match": false,
+    "expected_evidence_found": false,
+    "structural_pass": false,
+    "error": null,
+    "seconds": 2.2453
+  },
+  {
+    "id": "Q044",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாயின் இரண்டு நிலவுகளின் பெயர்கள் என்ன?",
+    "document": "mars.txt",
+    "evidence": "Phobos and Deimos",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "answer": "செவ்வாயின் இரண்டு நிலவுகளின் பெயர்கள் போபோஸ் (Phobos) மற்றும் டெய்மோஸ் (Deimos) ஆகும்.",
+    "sources": [
+      {
+        "document": "mars.txt",
+        "text": "ongest season at 194 sols. Autumn in the northern hemisphere (spring in the southern) is the shortest at 142 days. Northern winter/southern summer is 154 sols, and northern summer/southern winter is 178 sols.\n\n\nMoons\n\n\nMars has two small moons, Phobos and Deimos , that may be captured asteroids.",
+        "offset": 2351,
+        "id": "mars:2351",
+        "score": 0.7958719730377197,
+        "quote": "Mars has two small moons, Phobos and Deimos"
+      }
+    ],
+    "refused": false,
+    "citation_exact": true,
+    "source_match": true,
+    "expected_evidence_found": true,
+    "structural_pass": true,
+    "error": null,
+    "seconds": 5.3961
+  },
+  {
+    "id": "Q045",
+    "language": "TA",
+    "category": "factual",
+    "question": "செவ்வாய் ஏன் சிவப்பாக உள்ளது?",
+    "document": "mars.txt",
+    "evidence": "oxidize",
+    "size": 300,
+    "mode": "hybrid",
+    "answer_correct": null,
+    "structural_pass": false,
+    "error": "ProviderUnavailable",
+    "seconds": 6.4234
+  }
+]

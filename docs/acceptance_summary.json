@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-08T02:34:30.873794+00:00",
+  "configuration": {
+    "size": 300,
+    "mode": "hybrid"
+  },
+  "initialization_seconds": 1.833125299999665,
+  "planned_cases": 29,
+  "executed_cases": 14,
+  "structural_passes": 11,
+  "factual_cases": 14,
+  "factual_structural_passes": 11,
+  "negative_cases": 0,
+  "negative_passes": 0,
+  "provider_errors": 1,
+  "mean_successful_seconds": 3.3052545454545452,
+  "cache": {
+    "question": "When did life begin in Earth's oceans?",
+    "original_seconds": 2.9412,
+    "repeat_seconds": 0.00022519999993164674,
+    "answer_unchanged": true,
+    "sources_unchanged": true
+  },
+  "semantic_correctness": "Requires manual review"
+}

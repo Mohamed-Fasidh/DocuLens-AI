@@ -1,0 +1,179 @@
+# DocuLens AI
+
+Evidence-first multilingual document question answering
+for the VisionNex AI Internship assignment.
+
+## Overview
+
+DocuLens AI answers English and Tamil questions using
+three NASA planetary science documents.
+
+The application retrieves the three most relevant chunks
+and generates answers with exact supporting quotations.
+
+Unsupported questions receive:
+"I don't know from these documents".
+
+## Architecture
+
+Question -> Query expansion -> ONNX embeddings ->
+FAISS and BM25 -> Reciprocal rank fusion ->
+Top 3 chunks -> LLM -> Citation validation ->
+Answer or refusal.
+
+## Technology choices
+
+| Component | Technology | Reason |
+|---|---|---|
+| Language | Python 3.11 | Mature AI ecosystem |
+| Interface | Streamlit | Interactive workspace |
+| Embeddings | Multilingual E5-small | Multilingual retrieval |
+| Runtime | ONNX INT8 | Efficient CPU inference |
+| Vector store | FAISS | Local exact similarity search |
+| Lexical search | BM25 | Complements semantic search |
+| Ranking | Reciprocal rank fusion | Combines retrieval signals |
+| Generation | Gemini or Ollama | Configurable generation |
+| Testing | pytest | Repeatable offline tests |
+
+## Installation
+
+Install Python 3.11 and execute these commands
+from the project directory.
+
+    python -m venv .venv
+    .venv/Scripts/python.exe -m pip install -r requirements-dev.txt
+
+Copy .env.example to .env and configure an available,
+authorized answer provider.
+
+For local inference, Ollama requires a running server
+and an installed model.
+
+Never commit .env or provider credentials.
+
+Start the application:
+
+    .venv/Scripts/python.exe -m streamlit run app.py
+
+Open http://localhost:8501.
+
+The first run downloads the embedding model.
+Subsequent runs reuse the model and vector index.
+
+ONNX is the default embedding backend.
+The optional Torch backend uses requirements-torch.txt.
+
+## Source documents
+
+| Document | Publisher | Source |
+|---|---|---|
+| earth.txt | NASA Science | https://science.nasa.gov/earth/facts/ |
+| mars.txt | NASA Science | https://science.nasa.gov/mars/facts/ |
+| moon.txt | NASA Science | https://science.nasa.gov/moon/facts/ |
+
+Source metadata and SHA-256 checksums are recorded
+in docs/sources.json.
+
+Review source reuse terms and third-party notices
+before publicly redistributing the corpus.
+
+## Development evaluation
+
+The dataset contains 60 cases: 40 English factual,
+10 Tamil factual and 10 negative questions.
+
+The retrieval benchmark evaluates 50 factual cases
+under four configurations.
+
+| Chunk size | Strategy | Top-1 | Recall@3 | Mean latency |
+|---|---|---:|---:|---:|
+| 300 | dense | 80% | 96% | 8.07 ms |
+| 300 | hybrid | 78% | 98% | 8.81 ms |
+| 800 | dense | 74% | 94% | 7.53 ms |
+| 800 | hybrid | 78% | 100% | 7.62 ms |
+
+### Selected configuration
+
+- Chunk size: 800 characters
+- Strategy: hybrid
+- Recall@3: 100%
+- Top-1 retrieval: 78%
+- MRR: 0.8833
+- Mean retrieval latency: 7.62 ms
+- P95 retrieval latency: 14.14 ms
+- English Recall@3: 100%
+- Tamil Recall@3: 100%
+
+Paraphrase retrieval passed 11 of 12 development cases.
+
+These development results do not establish independent
+generalization or generated-answer accuracy.
+
+## Actual answer evaluation
+
+| Question | Observed answer summary | Correct |
+|---|---|---|
+| What is the origin of Earth's name? | Germanic word meaning the ground | Yes |
+| Why does Mars appear red? | Iron oxidation and atmospheric dust | Yes |
+| What are the names of Mars' moons? (Tamil) | Phobos and Deimos | Yes |
+| What is the capital of France? | I don't know from these documents | Correct refusal |
+| What is the radius of Mars? | 3,390 kilometers | Yes |
+
+The first four results were reviewed after the final
+reliability upgrade. The fifth is from an earlier
+live acceptance run.
+
+## Observed response latency
+
+| Question | Latency |
+|---|---:|
+| Mars moons in Tamil | 6.86 s |
+| Earth name origin | 1.73 s |
+| Mars red color | 2.88 s |
+| France refusal | 2.16 s |
+
+Mean across these four responses: 3.41 seconds.
+
+## Reliability features
+
+- Exact quotation validation.
+- One correction attempt for structurally invalid responses.
+- Transient provider retries.
+- Session-scoped answer caching.
+- Persistent failed-question retry.
+- Source document integrity checks.
+- Conversation export.
+
+## Testing
+
+    .venv/Scripts/python.exe -m pytest -q
+    .venv/Scripts/python.exe scripts/verify_sources.py
+    .venv/Scripts/python.exe evaluate.py
+
+Live acceptance testing requires a configured provider
+and is separate from offline regression testing.
+
+## Limitations and improvements
+
+Exact quotation validation verifies source text integrity,
+not semantic entailment.
+
+Tamil expansion uses a domain-specific glossary.
+The small development corpus limits generalization.
+
+Future improvements include independent evaluation,
+semantic answer grading, broader multilingual retrieval,
+and multi-user load testing.
+
+Provider outages can increase response latency.
+
+## Verification status
+
+- 54 offline regression tests passed.
+- Three source document checksums passed.
+- Local Streamlit startup verified.
+- Four final-version live responses reviewed.
+- Docker and remote CI execution remain unverified.
+
+This is an internship assignment release candidate,
+not a certified production service.

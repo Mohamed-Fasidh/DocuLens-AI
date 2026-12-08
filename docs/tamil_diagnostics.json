@@ -1,0 +1,250 @@
+[
+  {
+    "case": "Q043",
+    "size": 300,
+    "mode": "dense",
+    "expanded": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது? Earth",
+    "evidence_found": true,
+    "retrieval_ms": 10.39230000014868,
+    "chunks": [
+      {
+        "document": "earth.txt",
+        "text": "s (3.6 kilometers) and contains 97% of Earth's water. Almost all of Earth's volcanoes are hidden under these oceans. Hawaii's Mauna Kea volcano is taller from base to summit than Mount Everest, but most of it is underwater. Earth's longest mountain range is also underwater, at the bottom of the",
+        "offset": 5418,
+        "id": "earth:5418",
+        "score": 0.8512856960296631
+      },
+      {
+        "document": "earth.txt",
+        "text": "rthquakes result when plates grind past one another, ride up over one another, collide to make mountains, or split and separate.\n\nEarth's global ocean, which covers about 71% of the planet's surface, has an average depth of about 2.3 miles (3.6 kilometers) and contains 97% of Earth's water. Almost",
+        "offset": 5180,
+        "id": "earth:5180",
+        "score": 0.851022481918335
+      },
+      {
+        "document": "earth.txt",
+        "text": "is thinner and extends about 3 miles (5 kilometers) from the seafloor to the top of the mantle.\n\n\nSurface\n\n\nLike Mars and Venus, Earth has volcanoes, mountains, and valleys. Earth's lithosphere, which includes the crust (both continental and oceanic) and the upper mantle, is divided into huge",
+        "offset": 4712,
+        "id": "earth:4712",
+        "score": 0.8362669348716736
+      }
+    ]
+  },
+  {
+    "case": "Q048",
+    "size": 300,
+    "mode": "dense",
+    "expanded": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு? Earth Moon gravity relative comparison force",
+    "evidence_found": false,
+    "retrieval_ms": 11.263899999903515,
+    "chunks": [
+      {
+        "document": "earth.txt",
+        "text": " the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest",
+        "offset": 3071,
+        "id": "earth:3071",
+        "score": 0.8374123573303223
+      },
+      {
+        "document": "moon.txt",
+        "text": "es, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and Distance\n\n\nWith a radius of about 1,080 miles (1,740 kilometers), the Moon is less than a third of the width of Earth. If Earth were the size of a nickel, the Moon would be about as big as a coffee bean.\n\nThe Moon is",
+        "offset": 709,
+        "id": "moon:709",
+        "score": 0.8372724056243896
+      },
+      {
+        "document": "earth.txt",
+        "text": "rthquakes result when plates grind past one another, ride up over one another, collide to make mountains, or split and separate.\n\nEarth's global ocean, which covers about 71% of the planet's surface, has an average depth of about 2.3 miles (3.6 kilometers) and contains 97% of Earth's water. Almost",
+        "offset": 5180,
+        "id": "earth:5180",
+        "score": 0.8333488702774048
+      }
+    ]
+  },
+  {
+    "case": "Q043",
+    "size": 300,
+    "mode": "hybrid",
+    "expanded": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது? Earth",
+    "evidence_found": false,
+    "retrieval_ms": 8.9655000001585,
+    "chunks": [
+      {
+        "document": "earth.txt",
+        "text": "s (3.6 kilometers) and contains 97% of Earth's water. Almost all of Earth's volcanoes are hidden under these oceans. Hawaii's Mauna Kea volcano is taller from base to summit than Mount Everest, but most of it is underwater. Earth's longest mountain range is also underwater, at the bottom of the",
+        "offset": 5418,
+        "id": "earth:5418",
+        "score": 0.8512856960296631
+      },
+      {
+        "document": "earth.txt",
+        "text": "is thinner and extends about 3 miles (5 kilometers) from the seafloor to the top of the mantle.\n\n\nSurface\n\n\nLike Mars and Venus, Earth has volcanoes, mountains, and valleys. Earth's lithosphere, which includes the crust (both continental and oceanic) and the upper mantle, is divided into huge",
+        "offset": 4712,
+        "id": "earth:4712",
+        "score": 0.8362669348716736
+      },
+      {
+        "document": "earth.txt",
+        "text": ",080 miles (1,738 kilometers), the Moon is the fifth largest moon in our solar system (after Ganymede, Titan, Callisto, and Io).\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away from Earth. That means 30 Earth-sized planets could fit in between Earth and its",
+        "offset": 3310,
+        "id": "earth:3310",
+        "score": 0.8084962368011475
+      }
+    ]
+  },
+  {
+    "case": "Q048",
+    "size": 300,
+    "mode": "hybrid",
+    "expanded": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு? Earth Moon gravity relative comparison force",
+    "evidence_found": false,
+    "retrieval_ms": 12.372400000003836,
+    "chunks": [
+      {
+        "document": "moon.txt",
+        "text": "he Moon would be about as big as a coffee bean.\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away. That means 30 Earth-sized planets could fit in between Earth and the Moon.\n\nThe Moon is slowly moving away from Earth, getting about an inch farther away each year.\n\n\nOrbit and",
+        "offset": 948,
+        "id": "moon:948",
+        "score": 0.8278992176055908
+      },
+      {
+        "document": "moon.txt",
+        "text": "es, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and Distance\n\n\nWith a radius of about 1,080 miles (1,740 kilometers), the Moon is less than a third of the width of Earth. If Earth were the size of a nickel, the Moon would be about as big as a coffee bean.\n\nThe Moon is",
+        "offset": 709,
+        "id": "moon:709",
+        "score": 0.8372724056243896
+      },
+      {
+        "document": "earth.txt",
+        "text": " the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest",
+        "offset": 3071,
+        "id": "earth:3071",
+        "score": 0.8374123573303223
+      }
+    ]
+  },
+  {
+    "case": "Q043",
+    "size": 800,
+    "mode": "dense",
+    "expanded": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது? Earth",
+    "evidence_found": true,
+    "retrieval_ms": 9.4941999996081,
+    "chunks": [
+      {
+        "document": "earth.txt",
+        "text": "wth of our fingernails. Earthquakes result when plates grind past one another, ride up over one another, collide to make mountains, or split and separate.\n\nEarth's global ocean, which covers about 71% of the planet's surface, has an average depth of about 2.3 miles (3.6 kilometers) and contains 97% of Earth's water. Almost all of Earth's volcanoes are hidden under these oceans. Hawaii's Mauna Kea volcano is taller from base to summit than Mount Everest, but most of it is underwater. Earth's longest mountain range is also underwater, at the bottom of the Arctic and Atlantic oceans. It is four times longer than the Andes, Rockies and Himalayas combined.\n\n\nAtmosphere\n\n\nNear the surface, Earth has an atmosphere that consists of 78% nitrogen, 21% oxygen, and 1% other gases such as argon,",
+        "offset": 5154,
+        "id": "earth:5154",
+        "score": 0.8543068766593933
+      },
+      {
+        "document": "earth.txt",
+        "text": "billion years ago, Earth formed when gravity pulled swirling gas and dust in to become the third planet from the Sun. Like its fellow terrestrial planets, Earth has a central core, a rocky mantle, and a solid crust.\n\n\nStructure\n\n\nEarth is composed of four main layers, starting with an inner core at the planet's center, enveloped by the outer core, mantle, and crust.\n\nThe inner core is a solid sphere made of iron and nickel metals about 759 miles (1,221 kilometers) in radius. There the temperature is as high as 9,800 degrees Fahrenheit (5,400 degrees Celsius). Surrounding the inner core is the outer core. This layer is about 1,400 miles (2,300 kilometers) thick, made of iron and nickel fluids.\n\nIn between the outer core and crust is the mantle, the thickest layer. This hot, viscous mixture",
+        "offset": 3680,
+        "id": "earth:3680",
+        "score": 0.8317580223083496
+      },
+      {
+        "document": "earth.txt",
+        "text": "is the mantle, the thickest layer. This hot, viscous mixture of molten rock is about 1,800 miles (2,900 kilometers) thick and has the consistency of caramel. The outermost layer, Earth's crust, goes about 19 miles (30 kilometers) deep on average on land. At the bottom of the ocean, the crust is thinner and extends about 3 miles (5 kilometers) from the seafloor to the top of the mantle.\n\n\nSurface\n\n\nLike Mars and Venus, Earth has volcanoes, mountains, and valleys. Earth's lithosphere, which includes the crust (both continental and oceanic) and the upper mantle, is divided into huge plates that are constantly moving. For example, the North American plate moves west over the Pacific Ocean basin, roughly at a rate equal to the growth of our fingernails. Earthquakes result when plates grind",
+        "offset": 4419,
+        "id": "earth:4419",
+        "score": 0.8313822746276855
+      }
+    ]
+  },
+  {
+    "case": "Q048",
+    "size": 800,
+    "mode": "dense",
+    "expanded": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு? Earth Moon gravity relative comparison force",
+    "evidence_found": false,
+    "retrieval_ms": 12.037800000143761,
+    "chunks": [
+      {
+        "document": "moon.txt",
+        "text": "ittle more hospitable for future human colonists.\n\n\nSize and Distance\n\n\nWith a radius of about 1,080 miles (1,740 kilometers), the Moon is less than a third of the width of Earth. If Earth were the size of a nickel, the Moon would be about as big as a coffee bean.\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away. That means 30 Earth-sized planets could fit in between Earth and the Moon.\n\nThe Moon is slowly moving away from Earth, getting about an inch farther away each year.\n\n\nOrbit and Rotation\n\n\nThe Moon is rotating at the same rate that it revolves around Earth (called synchronous rotation ), so the same hemisphere faces Earth all the time. Some people call the far side – the hemisphere we never see from Earth – the \"dark side\", but that's misleading.\n\nAs the Moon",
+        "offset": 731,
+        "id": "moon:731",
+        "score": 0.840449333190918
+      },
+      {
+        "document": "earth.txt",
+        "text": "wth of our fingernails. Earthquakes result when plates grind past one another, ride up over one another, collide to make mountains, or split and separate.\n\nEarth's global ocean, which covers about 71% of the planet's surface, has an average depth of about 2.3 miles (3.6 kilometers) and contains 97% of Earth's water. Almost all of Earth's volcanoes are hidden under these oceans. Hawaii's Mauna Kea volcano is taller from base to summit than Mount Everest, but most of it is underwater. Earth's longest mountain range is also underwater, at the bottom of the Arctic and Atlantic oceans. It is four times longer than the Andes, Rockies and Himalayas combined.\n\n\nAtmosphere\n\n\nNear the surface, Earth has an atmosphere that consists of 78% nitrogen, 21% oxygen, and 1% other gases such as argon,",
+        "offset": 5154,
+        "id": "earth:5154",
+        "score": 0.8397738337516785
+      },
+      {
+        "document": "earth.txt",
+        "text": "e” with Earth as both orbit the Sun.\n\nSome moons are bits of rock that were captured by a planet's gravity, but our Moon is likely the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest moon in our solar system (after Ganymede, Titan, Callisto, and Io).\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away from Earth. That means 30 Earth-sized planets could fit in between Earth and its Moon.\n\n\nRings\n\n\n\nFormation\n\n\nWhen the solar system settled into its current layout about 4.5 billion years ago, Earth formed when gravity pulled swirling",
+        "offset": 2941,
+        "id": "earth:2941",
+        "score": 0.8322646617889404
+      }
+    ]
+  },
+  {
+    "case": "Q043",
+    "size": 800,
+    "mode": "hybrid",
+    "expanded": "பூமியின் மேற்பரப்பில் கடல் எத்தனை சதவீதம் உள்ளது? Earth",
+    "evidence_found": true,
+    "retrieval_ms": 9.661600000072212,
+    "chunks": [
+      {
+        "document": "earth.txt",
+        "text": "Document: Earth Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/earth/facts/\n\n\nNamesake\n\n\nThe name Earth is about 1,000 years old. All of the planets, except for Earth, were named after Greek and Roman gods and goddesses. However, the name Earth is a Germanic word, which simply means “the ground.”\n\n\nPotential for Life\n\n\nEarth has a very hospitable temperature and mix of chemicals that have made life abundant here. Most notably, Earth is unique in that most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining life are changing due to the",
+        "offset": 0,
+        "id": "earth:0",
+        "score": 0.8122385740280151
+      },
+      {
+        "document": "earth.txt",
+        "text": "wth of our fingernails. Earthquakes result when plates grind past one another, ride up over one another, collide to make mountains, or split and separate.\n\nEarth's global ocean, which covers about 71% of the planet's surface, has an average depth of about 2.3 miles (3.6 kilometers) and contains 97% of Earth's water. Almost all of Earth's volcanoes are hidden under these oceans. Hawaii's Mauna Kea volcano is taller from base to summit than Mount Everest, but most of it is underwater. Earth's longest mountain range is also underwater, at the bottom of the Arctic and Atlantic oceans. It is four times longer than the Andes, Rockies and Himalayas combined.\n\n\nAtmosphere\n\n\nNear the surface, Earth has an atmosphere that consists of 78% nitrogen, 21% oxygen, and 1% other gases such as argon,",
+        "offset": 5154,
+        "id": "earth:5154",
+        "score": 0.8543068766593933
+      },
+      {
+        "document": "earth.txt",
+        "text": "e” with Earth as both orbit the Sun.\n\nSome moons are bits of rock that were captured by a planet's gravity, but our Moon is likely the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest moon in our solar system (after Ganymede, Titan, Callisto, and Io).\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away from Earth. That means 30 Earth-sized planets could fit in between Earth and its Moon.\n\n\nRings\n\n\n\nFormation\n\n\nWhen the solar system settled into its current layout about 4.5 billion years ago, Earth formed when gravity pulled swirling",
+        "offset": 2941,
+        "id": "earth:2941",
+        "score": 0.8197529911994934
+      }
+    ]
+  },
+  {
+    "case": "Q048",
+    "size": 800,
+    "mode": "hybrid",
+    "expanded": "நிலாவின் ஈர்ப்பு விசை பூமியுடன் ஒப்பிடும்போது எவ்வளவு? Earth Moon gravity relative comparison force",
+    "evidence_found": false,
+    "retrieval_ms": 11.449900000116031,
+    "chunks": [
+      {
+        "document": "earth.txt",
+        "text": "e” with Earth as both orbit the Sun.\n\nSome moons are bits of rock that were captured by a planet's gravity, but our Moon is likely the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest moon in our solar system (after Ganymede, Titan, Callisto, and Io).\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away from Earth. That means 30 Earth-sized planets could fit in between Earth and its Moon.\n\n\nRings\n\n\n\nFormation\n\n\nWhen the solar system settled into its current layout about 4.5 billion years ago, Earth formed when gravity pulled swirling",
+        "offset": 2941,
+        "id": "earth:2941",
+        "score": 0.8322646617889404
+      },
+      {
+        "document": "moon.txt",
+        "text": "ittle more hospitable for future human colonists.\n\n\nSize and Distance\n\n\nWith a radius of about 1,080 miles (1,740 kilometers), the Moon is less than a third of the width of Earth. If Earth were the size of a nickel, the Moon would be about as big as a coffee bean.\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away. That means 30 Earth-sized planets could fit in between Earth and the Moon.\n\nThe Moon is slowly moving away from Earth, getting about an inch farther away each year.\n\n\nOrbit and Rotation\n\n\nThe Moon is rotating at the same rate that it revolves around Earth (called synchronous rotation ), so the same hemisphere faces Earth all the time. Some people call the far side – the hemisphere we never see from Earth – the \"dark side\", but that's misleading.\n\nAs the Moon",
+        "offset": 731,
+        "id": "moon:731",
+        "score": 0.840449333190918
+      },
+      {
+        "document": "earth.txt",
+        "text": "billion years ago, Earth formed when gravity pulled swirling gas and dust in to become the third planet from the Sun. Like its fellow terrestrial planets, Earth has a central core, a rocky mantle, and a solid crust.\n\n\nStructure\n\n\nEarth is composed of four main layers, starting with an inner core at the planet's center, enveloped by the outer core, mantle, and crust.\n\nThe inner core is a solid sphere made of iron and nickel metals about 759 miles (1,221 kilometers) in radius. There the temperature is as high as 9,800 degrees Fahrenheit (5,400 degrees Celsius). Surrounding the inner core is the outer core. This layer is about 1,400 miles (2,300 kilometers) thick, made of iron and nickel fluids.\n\nIn between the outer core and crust is the mantle, the thickest layer. This hot, viscous mixture",
+        "offset": 3680,
+        "id": "earth:3680",
+        "score": 0.8286890983581543
+      }
+    ]
+  }
+]

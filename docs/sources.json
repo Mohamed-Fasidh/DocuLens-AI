@@ -1,0 +1,29 @@
+[
+  {
+    "document": "earth.txt",
+    "publisher": "NASA Science",
+    "source_url": "https://science.nasa.gov/earth/facts/",
+    "retrieved_at": "2026-12-07T17:47:37.034669+00:00",
+    "characters": 7520,
+    "sha256": "32c43ec4f16a26367d8600bbed22d9256884830a4c3ef7bc7cb94b85ed207b20",
+    "extraction": "Selected scientific sections"
+  },
+  {
+    "document": "mars.txt",
+    "publisher": "NASA Science",
+    "source_url": "https://science.nasa.gov/mars/facts/",
+    "retrieved_at": "2026-12-07T17:47:37.543873+00:00",
+    "characters": 6075,
+    "sha256": "cce9cc59be9041920bf807474c81fc434eb425edaad889a5a37e2e1651791615",
+    "extraction": "Selected scientific sections"
+  },
+  {
+    "document": "moon.txt",
+    "publisher": "NASA Science",
+    "source_url": "https://science.nasa.gov/moon/facts/",
+    "retrieved_at": "2026-12-07T17:47:38.113586+00:00",
+    "characters": 5725,
+    "sha256": "cb2c35a79cafc799c3b261b9fdb12352682fcd727b013f4dbc9de4897accb480",
+    "extraction": "Selected scientific sections"
+  }
+]

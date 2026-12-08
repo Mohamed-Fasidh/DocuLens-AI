@@ -1,0 +1,410 @@
+[
+  {
+    "id": "M01",
+    "question": "செவ்வாயின் இரண்டு நிலவுகளின் பெயர்கள் என்ன?",
+    "expected_document": "mars.txt",
+    "expected_terms": [
+      "Phobos",
+      "Deimos"
+    ],
+    "passed": true,
+    "latency_ms": 14.322600000014063,
+    "retrieved_chunks": [
+      {
+        "document": "mars.txt",
+        "text": " length because of Mars' elliptical, egg-shaped orbit around the Sun.\n\nSpring in the northern hemisphere (autumn in the southern) is the longest season at 194 sols. Autumn in the northern hemisphere (spring in the southern) is the shortest at 142 days. Northern winter/southern summer is 154 sols, and northern summer/southern winter is 178 sols.\n\n\nMoons\n\n\nMars has two small moons, Phobos and Deimos , that may be captured asteroids. They're potato-shaped because they have too little mass for gravity to make them spherical.\n\nThe moons get their names from the horses that pulled the chariot of the Greek god of war, Ares (whose Roman counterpart is Mars).\n\nPhobos, the innermost and larger moon, is heavily cratered, with deep grooves on its surface. It is slowly moving towards Mars and will",
+        "offset": 2213,
+        "id": "mars:2213",
+        "score": 0.8623799085617065
+      },
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.8701249361038208
+      },
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8691743612289429
+      }
+    ]
+  },
+  {
+    "id": "M02",
+    "question": "செவ்வாயின் நிலவுகளின் பெயர்கள் என்ன?",
+    "expected_document": "mars.txt",
+    "expected_terms": [
+      "Phobos",
+      "Deimos"
+    ],
+    "passed": true,
+    "latency_ms": 12.38279999961378,
+    "retrieved_chunks": [
+      {
+        "document": "mars.txt",
+        "text": " length because of Mars' elliptical, egg-shaped orbit around the Sun.\n\nSpring in the northern hemisphere (autumn in the southern) is the longest season at 194 sols. Autumn in the northern hemisphere (spring in the southern) is the shortest at 142 days. Northern winter/southern summer is 154 sols, and northern summer/southern winter is 178 sols.\n\n\nMoons\n\n\nMars has two small moons, Phobos and Deimos , that may be captured asteroids. They're potato-shaped because they have too little mass for gravity to make them spherical.\n\nThe moons get their names from the horses that pulled the chariot of the Greek god of war, Ares (whose Roman counterpart is Mars).\n\nPhobos, the innermost and larger moon, is heavily cratered, with deep grooves on its surface. It is slowly moving towards Mars and will",
+        "offset": 2213,
+        "id": "mars:2213",
+        "score": 0.8617539405822754
+      },
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.8672726154327393
+      },
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8619742393493652
+      }
+    ]
+  },
+  {
+    "id": "M03",
+    "question": "What are the names of Mars' moons?",
+    "expected_document": "mars.txt",
+    "expected_terms": [
+      "Phobos",
+      "Deimos"
+    ],
+    "passed": true,
+    "latency_ms": 7.370199999968463,
+    "retrieved_chunks": [
+      {
+        "document": "mars.txt",
+        "text": " length because of Mars' elliptical, egg-shaped orbit around the Sun.\n\nSpring in the northern hemisphere (autumn in the southern) is the longest season at 194 sols. Autumn in the northern hemisphere (spring in the southern) is the shortest at 142 days. Northern winter/southern summer is 154 sols, and northern summer/southern winter is 178 sols.\n\n\nMoons\n\n\nMars has two small moons, Phobos and Deimos , that may be captured asteroids. They're potato-shaped because they have too little mass for gravity to make them spherical.\n\nThe moons get their names from the horses that pulled the chariot of the Greek god of war, Ares (whose Roman counterpart is Mars).\n\nPhobos, the innermost and larger moon, is heavily cratered, with deep grooves on its surface. It is slowly moving towards Mars and will",
+        "offset": 2213,
+        "id": "mars:2213",
+        "score": 0.8608846068382263
+      },
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.8411421775817871
+      },
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8482388854026794
+      }
+    ]
+  },
+  {
+    "id": "M04",
+    "question": "Name the natural satellites of Mars.",
+    "expected_document": "mars.txt",
+    "expected_terms": [
+      "Phobos",
+      "Deimos"
+    ],
+    "passed": true,
+    "latency_ms": 6.480799999735609,
+    "retrieved_chunks": [
+      {
+        "document": "mars.txt",
+        "text": " length because of Mars' elliptical, egg-shaped orbit around the Sun.\n\nSpring in the northern hemisphere (autumn in the southern) is the longest season at 194 sols. Autumn in the northern hemisphere (spring in the southern) is the shortest at 142 days. Northern winter/southern summer is 154 sols, and northern summer/southern winter is 178 sols.\n\n\nMoons\n\n\nMars has two small moons, Phobos and Deimos , that may be captured asteroids. They're potato-shaped because they have too little mass for gravity to make them spherical.\n\nThe moons get their names from the horses that pulled the chariot of the Greek god of war, Ares (whose Roman counterpart is Mars).\n\nPhobos, the innermost and larger moon, is heavily cratered, with deep grooves on its surface. It is slowly moving towards Mars and will",
+        "offset": 2213,
+        "id": "mars:2213",
+        "score": 0.8742852807044983
+      },
+      {
+        "document": "moon.txt",
+        "text": "ons\n\n\n\nFormation\n\n\nThe Moon likely formed after a Mars-sized body collided with Earth several billion years ago.\n\nThe resulting debris from both Earth and the impactor accumulated to form our natural satellite 239,000 miles (384,000 kilometers) away. The newly formed Moon was in a molten state, but within about 100 million years, most of the global \"magma ocean\" had crystallized, with less-dense rocks floating upward and eventually forming the lunar crust.\n\n\nStructure\n\n\nEarth's Moon has a core, mantle, and crust .\n\nThe Moon’s core is proportionally smaller than other terrestrial bodies' cores. The solid, iron-rich inner core is 149 miles (240 kilometers) in radius. It is surrounded by a liquid iron shell 56 miles (90 kilometers) thick. A partially molten layer surrounds the iron",
+        "offset": 2205,
+        "id": "moon:2205",
+        "score": 0.8694791793823242
+      },
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8593877553939819
+      }
+    ]
+  },
+  {
+    "id": "M05",
+    "question": "Which moons orbit the red planet?",
+    "expected_document": "mars.txt",
+    "expected_terms": [
+      "Phobos",
+      "Deimos"
+    ],
+    "passed": false,
+    "latency_ms": 6.406100000276638,
+    "retrieved_chunks": [
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8833969831466675
+      },
+      {
+        "document": "mars.txt",
+        "text": "“soil”), and dust of Mars. This dust gets kicked up into the atmosphere and from a distance makes the planet appear mostly red.\n\nInterestingly, while Mars is about half the diameter of Earth, its surface has nearly the same area as Earth’s dry land. Its volcanoes, impact craters, crustal movement, and atmospheric conditions such as dust storms have altered the landscape of Mars over many years, creating some of the solar system's most interesting topographical features.\n\n\nAtmosphere\n\n\nMars has a thin atmosphere made up mostly of carbon dioxide, nitrogen, and argon gases. To our eyes, the sky would be hazy and red because of suspended dust instead of the familiar blue tint we see on Earth. Mars' sparse atmosphere doesn't offer much protection from impacts by such objects as meteorites,",
+        "offset": 4423,
+        "id": "mars:4423",
+        "score": 0.8718835115432739
+      },
+      {
+        "document": "earth.txt",
+        "text": "irect solar heating produces winter in the south. Six months later, the situation is reversed. When spring and fall begin, both hemispheres receive roughly equal amounts of heat from the Sun.\n\n\nMoons\n\n\nEarth is the only planet in our solar system with only one moon. Our Moon is the brightest and most familiar object in the night sky. In many ways, the Moon is responsible for making Earth such a great home. It stabilizes our planet's wobble, which has made the climate less variable over thousands of years.\n\nEarth sometimes temporarily hosts orbiting asteroids or large rocks. They are typically trapped by Earth's gravity for a few months or years before returning to an orbit around the Sun. Some asteroids will be in a long “dance” with Earth as both orbit the Sun.\n\nSome moons are bits of",
+        "offset": 2205,
+        "id": "earth:2205",
+        "score": 0.860623300075531
+      }
+    ]
+  },
+  {
+    "id": "M06",
+    "question": "What are the Martian moons called?",
+    "expected_document": "mars.txt",
+    "expected_terms": [
+      "Phobos",
+      "Deimos"
+    ],
+    "passed": true,
+    "latency_ms": 7.589199999983975,
+    "retrieved_chunks": [
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8663055896759033
+      },
+      {
+        "document": "mars.txt",
+        "text": " length because of Mars' elliptical, egg-shaped orbit around the Sun.\n\nSpring in the northern hemisphere (autumn in the southern) is the longest season at 194 sols. Autumn in the northern hemisphere (spring in the southern) is the shortest at 142 days. Northern winter/southern summer is 154 sols, and northern summer/southern winter is 178 sols.\n\n\nMoons\n\n\nMars has two small moons, Phobos and Deimos , that may be captured asteroids. They're potato-shaped because they have too little mass for gravity to make them spherical.\n\nThe moons get their names from the horses that pulled the chariot of the Greek god of war, Ares (whose Roman counterpart is Mars).\n\nPhobos, the innermost and larger moon, is heavily cratered, with deep grooves on its surface. It is slowly moving towards Mars and will",
+        "offset": 2213,
+        "id": "mars:2213",
+        "score": 0.86741042137146
+      },
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.8561186194419861
+      }
+    ]
+  },
+  {
+    "id": "E01",
+    "question": "What is the origin of Earth's name?",
+    "expected_document": "earth.txt",
+    "expected_terms": [
+      "Germanic",
+      "ground"
+    ],
+    "passed": true,
+    "latency_ms": 6.284099999902537,
+    "retrieved_chunks": [
+      {
+        "document": "earth.txt",
+        "text": "Document: Earth Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/earth/facts/\n\n\nNamesake\n\n\nThe name Earth is about 1,000 years old. All of the planets, except for Earth, were named after Greek and Roman gods and goddesses. However, the name Earth is a Germanic word, which simply means “the ground.”\n\n\nPotential for Life\n\n\nEarth has a very hospitable temperature and mix of chemicals that have made life abundant here. Most notably, Earth is unique in that most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining life are changing due to the",
+        "offset": 0,
+        "id": "earth:0",
+        "score": 0.8809013366699219
+      },
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.83307945728302
+      },
+      {
+        "document": "earth.txt",
+        "text": "wth of our fingernails. Earthquakes result when plates grind past one another, ride up over one another, collide to make mountains, or split and separate.\n\nEarth's global ocean, which covers about 71% of the planet's surface, has an average depth of about 2.3 miles (3.6 kilometers) and contains 97% of Earth's water. Almost all of Earth's volcanoes are hidden under these oceans. Hawaii's Mauna Kea volcano is taller from base to summit than Mount Everest, but most of it is underwater. Earth's longest mountain range is also underwater, at the bottom of the Arctic and Atlantic oceans. It is four times longer than the Andes, Rockies and Himalayas combined.\n\n\nAtmosphere\n\n\nNear the surface, Earth has an atmosphere that consists of 78% nitrogen, 21% oxygen, and 1% other gases such as argon,",
+        "offset": 5154,
+        "id": "earth:5154",
+        "score": 0.8265060186386108
+      }
+    ]
+  },
+  {
+    "id": "E02",
+    "question": "Where does the name Earth come from?",
+    "expected_document": "earth.txt",
+    "expected_terms": [
+      "Germanic",
+      "ground"
+    ],
+    "passed": true,
+    "latency_ms": 7.400399999824003,
+    "retrieved_chunks": [
+      {
+        "document": "earth.txt",
+        "text": "Document: Earth Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/earth/facts/\n\n\nNamesake\n\n\nThe name Earth is about 1,000 years old. All of the planets, except for Earth, were named after Greek and Roman gods and goddesses. However, the name Earth is a Germanic word, which simply means “the ground.”\n\n\nPotential for Life\n\n\nEarth has a very hospitable temperature and mix of chemicals that have made life abundant here. Most notably, Earth is unique in that most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining life are changing due to the",
+        "offset": 0,
+        "id": "earth:0",
+        "score": 0.8771098256111145
+      },
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8372994065284729
+      },
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.8267523050308228
+      }
+    ]
+  },
+  {
+    "id": "E03",
+    "question": "What does the word Earth mean?",
+    "expected_document": "earth.txt",
+    "expected_terms": [
+      "Germanic",
+      "ground"
+    ],
+    "passed": true,
+    "latency_ms": 5.716799999845534,
+    "retrieved_chunks": [
+      {
+        "document": "earth.txt",
+        "text": "Document: Earth Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/earth/facts/\n\n\nNamesake\n\n\nThe name Earth is about 1,000 years old. All of the planets, except for Earth, were named after Greek and Roman gods and goddesses. However, the name Earth is a Germanic word, which simply means “the ground.”\n\n\nPotential for Life\n\n\nEarth has a very hospitable temperature and mix of chemicals that have made life abundant here. Most notably, Earth is unique in that most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining life are changing due to the",
+        "offset": 0,
+        "id": "earth:0",
+        "score": 0.8872607350349426
+      },
+      {
+        "document": "earth.txt",
+        "text": "e” with Earth as both orbit the Sun.\n\nSome moons are bits of rock that were captured by a planet's gravity, but our Moon is likely the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest moon in our solar system (after Ganymede, Titan, Callisto, and Io).\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away from Earth. That means 30 Earth-sized planets could fit in between Earth and its Moon.\n\n\nRings\n\n\n\nFormation\n\n\nWhen the solar system settled into its current layout about 4.5 billion years ago, Earth formed when gravity pulled swirling",
+        "offset": 2941,
+        "id": "earth:2941",
+        "score": 0.8443869948387146
+      },
+      {
+        "document": "moon.txt",
+        "text": "Earth – the \"dark side\", but that's misleading.\n\nAs the Moon orbits Earth, different parts are in sunlight or darkness at different times. The changing illumination is why, from our perspective, the Moon goes through phases . During a \"full moon,\" the hemisphere of the Moon we can see from Earth is fully illuminated by the Sun. And a \"new moon\" occurs when the far side of the Moon has full sunlight, and the side facing us is having its night.\n\nThe Moon makes a complete orbit around Earth in 27 Earth days and rotates or spins at that same rate, or in that same amount of time. Because Earth is moving as well – rotating on its axis as it orbits the Sun – from our perspective, the Moon appears to orbit us every 29 days.\n\n\nRings\n\n\n\nMoons\n\n\n\nFormation\n\n\nThe Moon likely formed after a Mars-sized",
+        "offset": 1466,
+        "id": "moon:1466",
+        "score": 0.8391886353492737
+      }
+    ]
+  },
+  {
+    "id": "E04",
+    "question": "What is the etymology of Earth?",
+    "expected_document": "earth.txt",
+    "expected_terms": [
+      "Germanic",
+      "ground"
+    ],
+    "passed": true,
+    "latency_ms": 7.726400000137801,
+    "retrieved_chunks": [
+      {
+        "document": "earth.txt",
+        "text": "Document: Earth Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/earth/facts/\n\n\nNamesake\n\n\nThe name Earth is about 1,000 years old. All of the planets, except for Earth, were named after Greek and Roman gods and goddesses. However, the name Earth is a Germanic word, which simply means “the ground.”\n\n\nPotential for Life\n\n\nEarth has a very hospitable temperature and mix of chemicals that have made life abundant here. Most notably, Earth is unique in that most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining life are changing due to the",
+        "offset": 0,
+        "id": "earth:0",
+        "score": 0.878854513168335
+      },
+      {
+        "document": "earth.txt",
+        "text": "wth of our fingernails. Earthquakes result when plates grind past one another, ride up over one another, collide to make mountains, or split and separate.\n\nEarth's global ocean, which covers about 71% of the planet's surface, has an average depth of about 2.3 miles (3.6 kilometers) and contains 97% of Earth's water. Almost all of Earth's volcanoes are hidden under these oceans. Hawaii's Mauna Kea volcano is taller from base to summit than Mount Everest, but most of it is underwater. Earth's longest mountain range is also underwater, at the bottom of the Arctic and Atlantic oceans. It is four times longer than the Andes, Rockies and Himalayas combined.\n\n\nAtmosphere\n\n\nNear the surface, Earth has an atmosphere that consists of 78% nitrogen, 21% oxygen, and 1% other gases such as argon,",
+        "offset": 5154,
+        "id": "earth:5154",
+        "score": 0.8372377157211304
+      },
+      {
+        "document": "earth.txt",
+        "text": "e” with Earth as both orbit the Sun.\n\nSome moons are bits of rock that were captured by a planet's gravity, but our Moon is likely the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest moon in our solar system (after Ganymede, Titan, Callisto, and Io).\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away from Earth. That means 30 Earth-sized planets could fit in between Earth and its Moon.\n\n\nRings\n\n\n\nFormation\n\n\nWhen the solar system settled into its current layout about 4.5 billion years ago, Earth formed when gravity pulled swirling",
+        "offset": 2941,
+        "id": "earth:2941",
+        "score": 0.8341941237449646
+      }
+    ]
+  },
+  {
+    "id": "E05",
+    "question": "Which language gave Earth its name?",
+    "expected_document": "earth.txt",
+    "expected_terms": [
+      "Germanic",
+      "ground"
+    ],
+    "passed": true,
+    "latency_ms": 5.594899999778136,
+    "retrieved_chunks": [
+      {
+        "document": "earth.txt",
+        "text": "Document: Earth Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/earth/facts/\n\n\nNamesake\n\n\nThe name Earth is about 1,000 years old. All of the planets, except for Earth, were named after Greek and Roman gods and goddesses. However, the name Earth is a Germanic word, which simply means “the ground.”\n\n\nPotential for Life\n\n\nEarth has a very hospitable temperature and mix of chemicals that have made life abundant here. Most notably, Earth is unique in that most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining life are changing due to the",
+        "offset": 0,
+        "id": "earth:0",
+        "score": 0.8559554815292358
+      },
+      {
+        "document": "moon.txt",
+        "text": "Document: Moon Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/moon/facts/\n\n\nHow the Moon Got Its Name\n\n\nOur Moon shares a name with all moons simply because people didn't know other moons existed until Galileo Galilei discovered four moons orbiting Jupiter in 1610. In Latin, the Moon was called Luna, which is the main adjective for all things Moon-related: lunar.\n\n\nPotential for Life\n\n\nThe many missions that have explored the Moon have found no evidence to suggest it has its own living things. However, the Moon could be the site of future colonization by humans. The discovery that the Moon harbors water ice , and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists.\n\n\nSize and",
+        "offset": 0,
+        "id": "moon:0",
+        "score": 0.8103516697883606
+      },
+      {
+        "document": "earth.txt",
+        "text": "e” with Earth as both orbit the Sun.\n\nSome moons are bits of rock that were captured by a planet's gravity, but our Moon is likely the result of a collision billions of years ago. When Earth was a young planet, a large chunk of rock smashed into it, displacing a portion of Earth's interior. The resulting chunks clumped together and formed our Moon. With a radius of 1,080 miles (1,738 kilometers), the Moon is the fifth largest moon in our solar system (after Ganymede, Titan, Callisto, and Io).\n\nThe Moon is an average of 238,855 miles (384,400 kilometers) away from Earth. That means 30 Earth-sized planets could fit in between Earth and its Moon.\n\n\nRings\n\n\n\nFormation\n\n\nWhen the solar system settled into its current layout about 4.5 billion years ago, Earth formed when gravity pulled swirling",
+        "offset": 2941,
+        "id": "earth:2941",
+        "score": 0.8105469942092896
+      }
+    ]
+  },
+  {
+    "id": "E06",
+    "question": "Explain the naming of our planet.",
+    "expected_document": "earth.txt",
+    "expected_terms": [
+      "Germanic",
+      "ground"
+    ],
+    "passed": true,
+    "latency_ms": 6.9069999999555876,
+    "retrieved_chunks": [
+      {
+        "document": "mars.txt",
+        "text": "Document: Mars Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/mars/facts/\n\n\nIntroduction\n\n\nMars is one of the most explored bodies in our solar system, and it's the only planet where we've sent rovers to roam the alien landscape. NASA missions have found lots of evidence that Mars was much wetter and warmer, with a thicker atmosphere, billions of years ago.\n\n\nNamesake\n\n\nMars was named by the ancient Romans for their god of war because its reddish color was reminiscent of blood. Other civilizations also named the planet for this attribute — for example, the Egyptians called it \"Her Desher,\" meaning \"the red one.\" Even today, it is frequently called the \"Red Planet\" because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red.\n\n\nPotential for",
+        "offset": 0,
+        "id": "mars:0",
+        "score": 0.8598086833953857
+      },
+      {
+        "document": "earth.txt",
+        "text": "Document: Earth Facts\nPublisher: NASA Science\nSource: https://science.nasa.gov/earth/facts/\n\n\nNamesake\n\n\nThe name Earth is about 1,000 years old. All of the planets, except for Earth, were named after Greek and Roman gods and goddesses. However, the name Earth is a Germanic word, which simply means “the ground.”\n\n\nPotential for Life\n\n\nEarth has a very hospitable temperature and mix of chemicals that have made life abundant here. Most notably, Earth is unique in that most of our planet is covered in liquid water, since the temperature allows liquid water to exist for extended periods of time. Earth's vast oceans provided a convenient place for life to begin about 3.8 billion years ago.\n\nSome of the features of our planet that make it great for sustaining life are changing due to the",
+        "offset": 0,
+        "id": "earth:0",
+        "score": 0.8692673444747925
+      },
+      {
+        "document": "earth.txt",
+        "text": " 78% nitrogen, 21% oxygen, and 1% other gases such as argon, carbon dioxide, and neon. The atmosphere affects Earth's long-term climate and short-term local weather and shields us from much of the harmful radiation coming from the Sun. It also protects us from meteoroids, most of which burn up in the atmosphere, seen as meteors in the night sky, before they can strike the surface as meteorites.\n\n\nMagnetosphere\n\n\nOur planet's rapid rotation and molten nickel-iron core give rise to a magnetic field, which the solar wind distorts into a teardrop shape in space. (The solar wind is a stream of charged particles continuously ejected from the Sun.) When charged particles from the solar wind become trapped in Earth's magnetic field, they collide with air molecules above our planet's magnetic",
+        "offset": 5887,
+        "id": "earth:5887",
+        "score": 0.8481757044792175
+      }
+    ]
+  }
+]
