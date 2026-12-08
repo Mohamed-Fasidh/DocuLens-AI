@@ -11,7 +11,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.257,
+    "retrieval_ms": 5.783,
     "retrieved_ids": [
       "earth:0",
       "earth:239",
@@ -31,7 +31,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.515,
+    "retrieval_ms": 8.021,
     "retrieved_ids": [
       "earth:467",
       "earth:2833",
@@ -51,7 +51,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.624,
+    "retrieval_ms": 6.659,
     "retrieved_ids": [
       "earth:703",
       "earth:5418",
@@ -71,7 +71,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.005,
+    "retrieval_ms": 7.411,
     "retrieved_ids": [
       "earth:938",
       "mars:1177",
@@ -91,7 +91,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.038,
+    "retrieval_ms": 16.731,
     "retrieved_ids": [
       "earth:1176",
       "earth:1413",
@@ -111,7 +111,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.219,
+    "retrieval_ms": 8.874,
     "retrieved_ids": [
       "earth:1413",
       "earth:1176",
@@ -131,7 +131,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.746,
+    "retrieval_ms": 7.275,
     "retrieved_ids": [
       "earth:1413",
       "earth:1176",
@@ -151,7 +151,7 @@
     "top1": false,
     "recall_at_3": false,
     "reciprocal_rank": 0,
-    "retrieval_ms": 6.698,
+    "retrieval_ms": 9.464,
     "retrieved_ids": [
       "mars:1884",
       "earth:4945",
@@ -171,7 +171,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.507,
+    "retrieval_ms": 7.53,
     "retrieved_ids": [
       "earth:5180",
       "earth:5418",
@@ -191,7 +191,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.804,
+    "retrieval_ms": 10.022,
     "retrieved_ids": [
       "earth:5887",
       "earth:5653",
@@ -211,7 +211,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.134,
+    "retrieval_ms": 7.743,
     "retrieved_ids": [
       "earth:5887",
       "earth:5653",
@@ -231,7 +231,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.318,
+    "retrieval_ms": 9.576,
     "retrieved_ids": [
       "earth:4242",
       "earth:4712",
@@ -251,7 +251,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.35,
+    "retrieval_ms": 11.585,
     "retrieved_ids": [
       "earth:5418",
       "earth:5180",
@@ -271,7 +271,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.323,
+    "retrieval_ms": 10.988,
     "retrieved_ids": [
       "earth:5887",
       "mars:4713",
@@ -291,7 +291,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 5.037,
+    "retrieval_ms": 8.375,
     "retrieved_ids": [
       "mars:4240",
       "mars:711",
@@ -311,7 +311,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.252,
+    "retrieval_ms": 6.53,
     "retrieved_ids": [
       "mars:940",
       "mars:1177",
@@ -331,7 +331,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.947,
+    "retrieval_ms": 10.251,
     "retrieved_ids": [
       "mars:1415",
       "mars:1177",
@@ -351,7 +351,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.053,
+    "retrieval_ms": 7.384,
     "retrieved_ids": [
       "mars:1415",
       "mars:1650",
@@ -371,7 +371,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.647,
+    "retrieval_ms": 8.945,
     "retrieved_ids": [
       "mars:1650",
       "mars:1415",
@@ -391,7 +391,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 5.796,
+    "retrieval_ms": 7.393,
     "retrieved_ids": [
       "mars:1884",
       "mars:1650",
@@ -411,7 +411,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.813,
+    "retrieval_ms": 6.649,
     "retrieved_ids": [
       "mars:2587",
       "moon:235",
@@ -431,7 +431,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.513,
+    "retrieval_ms": 6.818,
     "retrieved_ids": [
       "mars:2824",
       "mars:1415",
@@ -451,7 +451,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.735,
+    "retrieval_ms": 6.886,
     "retrieved_ids": [
       "mars:1415",
       "mars:3062",
@@ -471,7 +471,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.167,
+    "retrieval_ms": 5.544,
     "retrieved_ids": [
       "mars:2118",
       "mars:2351",
@@ -491,7 +491,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.363,
+    "retrieval_ms": 5.716,
     "retrieved_ids": [
       "mars:2118",
       "mars:2351",
@@ -511,7 +511,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.841,
+    "retrieval_ms": 5.768,
     "retrieved_ids": [
       "mars:4713",
       "mars:4947",
@@ -531,7 +531,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.724,
+    "retrieval_ms": 5.417,
     "retrieved_ids": [
       "mars:5894",
       "mars:5657",
@@ -551,7 +551,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.733,
+    "retrieval_ms": 5.556,
     "retrieved_ids": [
       "moon:235",
       "moon:0",
@@ -571,7 +571,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.245,
+    "retrieval_ms": 6.286,
     "retrieved_ids": [
       "moon:235",
       "moon:0",
@@ -591,7 +591,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.219,
+    "retrieval_ms": 6.469,
     "retrieved_ids": [
       "moon:472",
       "earth:5418",
@@ -611,7 +611,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.531,
+    "retrieval_ms": 6.556,
     "retrieved_ids": [
       "earth:3310",
       "moon:948",
@@ -631,7 +631,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.16,
+    "retrieval_ms": 6.06,
     "retrieved_ids": [
       "moon:948",
       "moon:1180",
@@ -651,7 +651,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.373,
+    "retrieval_ms": 6.392,
     "retrieved_ids": [
       "moon:1180",
       "moon:1653",
@@ -671,7 +671,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.317,
+    "retrieval_ms": 6.262,
     "retrieved_ids": [
       "earth:1413",
       "moon:1892",
@@ -691,7 +691,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.449,
+    "retrieval_ms": 7.302,
     "retrieved_ids": [
       "moon:2598",
       "moon:3073",
@@ -711,7 +711,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.639,
+    "retrieval_ms": 5.802,
     "retrieved_ids": [
       "moon:3781",
       "earth:4242",
@@ -731,7 +731,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.772,
+    "retrieval_ms": 6.563,
     "retrieved_ids": [
       "moon:4020",
       "moon:3781",
@@ -751,7 +751,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.962,
+    "retrieval_ms": 6.223,
     "retrieved_ids": [
       "moon:4728",
       "moon:2598",
@@ -771,7 +771,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.326,
+    "retrieval_ms": 6.246,
     "retrieved_ids": [
       "moon:4963",
       "moon:5202",
@@ -791,7 +791,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.35,
+    "retrieval_ms": 5.58,
     "retrieved_ids": [
       "moon:5438",
       "mars:5894",
@@ -811,7 +811,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 16.029,
+    "retrieval_ms": 15.673,
     "retrieved_ids": [
       "earth:5887",
       "earth:5180",
@@ -831,7 +831,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.276,
+    "retrieval_ms": 12.553,
     "retrieved_ids": [
       "earth:1413",
       "moon:1892",
@@ -851,7 +851,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.738,
+    "retrieval_ms": 12.464,
     "retrieved_ids": [
       "earth:5180",
       "earth:4712",
@@ -871,7 +871,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.286,
+    "retrieval_ms": 12.534,
     "retrieved_ids": [
       "mars:2587",
       "moon:235",
@@ -891,7 +891,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 9.855,
+    "retrieval_ms": 9.895,
     "retrieved_ids": [
       "mars:4240",
       "mars:4478",
@@ -911,7 +911,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.898,
+    "retrieval_ms": 12.836,
     "retrieved_ids": [
       "mars:1650",
       "mars:1415",
@@ -931,7 +931,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 15.37,
+    "retrieval_ms": 15.092,
     "retrieved_ids": [
       "mars:4713",
       "mars:4947",
@@ -951,7 +951,7 @@
     "top1": false,
     "recall_at_3": false,
     "reciprocal_rank": 0,
-    "retrieval_ms": 14.998,
+    "retrieval_ms": 27.636,
     "retrieved_ids": [
       "moon:709",
       "moon:5438",
@@ -971,7 +971,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.941,
+    "retrieval_ms": 13.079,
     "retrieved_ids": [
       "moon:1892",
       "earth:1413",
@@ -991,7 +991,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 13.615,
+    "retrieval_ms": 13.57,
     "retrieved_ids": [
       "moon:4020",
       "moon:0",
@@ -1011,7 +1011,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.787,
+    "retrieval_ms": 6.462,
     "retrieved_ids": [
       "earth:0",
       "earth:239",
@@ -1031,7 +1031,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.055,
+    "retrieval_ms": 6.735,
     "retrieved_ids": [
       "earth:467",
       "earth:7063",
@@ -1051,7 +1051,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.756,
+    "retrieval_ms": 6.758,
     "retrieved_ids": [
       "earth:703",
       "earth:5418",
@@ -1071,7 +1071,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.276,
+    "retrieval_ms": 8.017,
     "retrieved_ids": [
       "earth:938",
       "mars:1177",
@@ -1091,7 +1091,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.059,
+    "retrieval_ms": 6.205,
     "retrieved_ids": [
       "earth:1176",
       "mars:1177",
@@ -1111,7 +1111,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 10.482,
+    "retrieval_ms": 6.096,
     "retrieved_ids": [
       "earth:1413",
       "mars:1415",
@@ -1131,7 +1131,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.521,
+    "retrieval_ms": 6.51,
     "retrieved_ids": [
       "earth:1413",
       "moon:1892",
@@ -1151,7 +1151,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 10.475,
+    "retrieval_ms": 6.12,
     "retrieved_ids": [
       "mars:1884",
       "mars:1650",
@@ -1171,7 +1171,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.915,
+    "retrieval_ms": 6.143,
     "retrieved_ids": [
       "earth:5180",
       "earth:5418",
@@ -1191,7 +1191,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 10.896,
+    "retrieval_ms": 7.451,
     "retrieved_ids": [
       "earth:5653",
       "earth:5887",
@@ -1211,7 +1211,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.563,
+    "retrieval_ms": 6.192,
     "retrieved_ids": [
       "earth:5653",
       "earth:5887",
@@ -1231,7 +1231,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 10.007,
+    "retrieval_ms": 10.137,
     "retrieved_ids": [
       "earth:4242",
       "earth:4712",
@@ -1251,7 +1251,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 10.005,
+    "retrieval_ms": 8.64,
     "retrieved_ids": [
       "earth:5418",
       "earth:5180",
@@ -1271,7 +1271,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 9.795,
+    "retrieval_ms": 10.707,
     "retrieved_ids": [
       "mars:4713",
       "earth:5887",
@@ -1291,7 +1291,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 7.617,
+    "retrieval_ms": 6.752,
     "retrieved_ids": [
       "mars:4478",
       "mars:4240",
@@ -1311,7 +1311,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.642,
+    "retrieval_ms": 9.476,
     "retrieved_ids": [
       "mars:940",
       "moon:2835",
@@ -1331,7 +1331,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 10.326,
+    "retrieval_ms": 9.008,
     "retrieved_ids": [
       "mars:1177",
       "earth:1176",
@@ -1351,7 +1351,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.752,
+    "retrieval_ms": 8.686,
     "retrieved_ids": [
       "mars:1415",
       "mars:1650",
@@ -1371,7 +1371,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 10.885,
+    "retrieval_ms": 8.669,
     "retrieved_ids": [
       "mars:1650",
       "mars:1415",
@@ -1391,7 +1391,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.413,
+    "retrieval_ms": 8.959,
     "retrieved_ids": [
       "mars:1884",
       "mars:1650",
@@ -1411,7 +1411,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.226,
+    "retrieval_ms": 10.139,
     "retrieved_ids": [
       "mars:2587",
       "mars:2351",
@@ -1431,7 +1431,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.341,
+    "retrieval_ms": 10.443,
     "retrieved_ids": [
       "mars:2824",
       "mars:1415",
@@ -1451,7 +1451,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.708,
+    "retrieval_ms": 9.59,
     "retrieved_ids": [
       "mars:1415",
       "mars:3062",
@@ -1471,7 +1471,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.454,
+    "retrieval_ms": 8.474,
     "retrieved_ids": [
       "mars:2118",
       "mars:2351",
@@ -1491,7 +1491,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 7.477,
+    "retrieval_ms": 11.015,
     "retrieved_ids": [
       "mars:2118",
       "mars:2351",
@@ -1511,7 +1511,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.352,
+    "retrieval_ms": 10.635,
     "retrieved_ids": [
       "mars:4713",
       "mars:4947",
@@ -1531,7 +1531,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.407,
+    "retrieval_ms": 10.785,
     "retrieved_ids": [
       "mars:5894",
       "moon:5438",
@@ -1551,7 +1551,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.207,
+    "retrieval_ms": 9.154,
     "retrieved_ids": [
       "moon:235",
       "moon:4020",
@@ -1571,7 +1571,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.483,
+    "retrieval_ms": 9.113,
     "retrieved_ids": [
       "moon:235",
       "moon:0",
@@ -1591,7 +1591,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.745,
+    "retrieval_ms": 10.565,
     "retrieved_ids": [
       "moon:472",
       "earth:5418",
@@ -1611,7 +1611,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 6.862,
+    "retrieval_ms": 12.895,
     "retrieved_ids": [
       "earth:938",
       "earth:3310",
@@ -1631,7 +1631,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.575,
+    "retrieval_ms": 9.279,
     "retrieved_ids": [
       "moon:948",
       "moon:1180",
@@ -1651,7 +1651,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.971,
+    "retrieval_ms": 10.297,
     "retrieved_ids": [
       "moon:1180",
       "moon:1417",
@@ -1671,7 +1671,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.791,
+    "retrieval_ms": 10.372,
     "retrieved_ids": [
       "earth:1413",
       "moon:1892",
@@ -1691,7 +1691,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.757,
+    "retrieval_ms": 10.977,
     "retrieved_ids": [
       "moon:3073",
       "earth:4242",
@@ -1711,7 +1711,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.251,
+    "retrieval_ms": 9.767,
     "retrieved_ids": [
       "moon:3781",
       "moon:3542",
@@ -1731,7 +1731,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.099,
+    "retrieval_ms": 9.312,
     "retrieved_ids": [
       "moon:4020",
       "moon:3781",
@@ -1751,7 +1751,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.34,
+    "retrieval_ms": 10.271,
     "retrieved_ids": [
       "moon:4728",
       "moon:4490",
@@ -1771,7 +1771,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.022,
+    "retrieval_ms": 12.129,
     "retrieved_ids": [
       "moon:4963",
       "moon:1653",
@@ -1791,7 +1791,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.099,
+    "retrieval_ms": 7.256,
     "retrieved_ids": [
       "moon:5438",
       "mars:5894",
@@ -1811,7 +1811,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 16.054,
+    "retrieval_ms": 23.837,
     "retrieved_ids": [
       "earth:5887",
       "earth:5653",
@@ -1831,7 +1831,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.13,
+    "retrieval_ms": 18.376,
     "retrieved_ids": [
       "earth:1413",
       "moon:1892",
@@ -1851,7 +1851,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.69,
+    "retrieval_ms": 17.645,
     "retrieved_ids": [
       "earth:5180",
       "earth:4712",
@@ -1871,7 +1871,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.546,
+    "retrieval_ms": 17.265,
     "retrieved_ids": [
       "mars:2587",
       "moon:0",
@@ -1891,7 +1891,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 10.023,
+    "retrieval_ms": 14.794,
     "retrieved_ids": [
       "mars:711",
       "mars:4478",
@@ -1911,7 +1911,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 13.195,
+    "retrieval_ms": 19.046,
     "retrieved_ids": [
       "mars:1650",
       "mars:1415",
@@ -1931,7 +1931,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 15.345,
+    "retrieval_ms": 19.237,
     "retrieved_ids": [
       "mars:4713",
       "mars:5657",
@@ -1951,7 +1951,7 @@
     "top1": false,
     "recall_at_3": false,
     "reciprocal_rank": 0,
-    "retrieval_ms": 16.294,
+    "retrieval_ms": 20.789,
     "retrieved_ids": [
       "moon:709",
       "moon:5438",
@@ -1971,7 +1971,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 13.695,
+    "retrieval_ms": 17.684,
     "retrieved_ids": [
       "moon:1892",
       "earth:1413",
@@ -1991,7 +1991,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 14.328,
+    "retrieval_ms": 19.473,
     "retrieved_ids": [
       "moon:0",
       "moon:4020",
@@ -2011,7 +2011,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.737,
+    "retrieval_ms": 5.731,
     "retrieved_ids": [
       "earth:0",
       "earth:3680",
@@ -2031,7 +2031,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.998,
+    "retrieval_ms": 7.959,
     "retrieved_ids": [
       "earth:0",
       "earth:1469",
@@ -2051,7 +2051,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.142,
+    "retrieval_ms": 6.687,
     "retrieved_ids": [
       "earth:732",
       "earth:5154",
@@ -2071,7 +2071,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.026,
+    "retrieval_ms": 7.356,
     "retrieved_ids": [
       "earth:732",
       "moon:5134",
@@ -2091,7 +2091,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.351,
+    "retrieval_ms": 6.015,
     "retrieved_ids": [
       "earth:1469",
       "earth:732",
@@ -2111,7 +2111,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.198,
+    "retrieval_ms": 6.018,
     "retrieved_ids": [
       "earth:1469",
       "earth:732",
@@ -2131,7 +2131,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.321,
+    "retrieval_ms": 6.336,
     "retrieved_ids": [
       "earth:1469",
       "earth:732",
@@ -2151,7 +2151,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 6.151,
+    "retrieval_ms": 6.097,
     "retrieved_ids": [
       "earth:4419",
       "earth:5154",
@@ -2171,7 +2171,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.329,
+    "retrieval_ms": 5.983,
     "retrieved_ids": [
       "earth:5154",
       "earth:4419",
@@ -2191,7 +2191,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 8.103,
+    "retrieval_ms": 6.123,
     "retrieved_ids": [
       "earth:5887",
       "earth:5154",
@@ -2211,7 +2211,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.715,
+    "retrieval_ms": 5.834,
     "retrieved_ids": [
       "earth:5887",
       "earth:5154",
@@ -2231,7 +2231,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.629,
+    "retrieval_ms": 6.669,
     "retrieved_ids": [
       "earth:4419",
       "earth:3680",
@@ -2251,7 +2251,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.161,
+    "retrieval_ms": 7.203,
     "retrieved_ids": [
       "earth:5154",
       "earth:4419",
@@ -2271,7 +2271,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.876,
+    "retrieval_ms": 6.986,
     "retrieved_ids": [
       "earth:5887",
       "mars:4423",
@@ -2291,7 +2291,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 4.678,
+    "retrieval_ms": 5.464,
     "retrieved_ids": [
       "mars:0",
       "mars:4423",
@@ -2311,7 +2311,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.712,
+    "retrieval_ms": 6.631,
     "retrieved_ids": [
       "mars:737",
       "mars:3686",
@@ -2331,7 +2331,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 5.57,
+    "retrieval_ms": 5.721,
     "retrieved_ids": [
       "mars:1476",
       "mars:737",
@@ -2351,7 +2351,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.44,
+    "retrieval_ms": 5.353,
     "retrieved_ids": [
       "mars:1476",
       "mars:737",
@@ -2371,7 +2371,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.87,
+    "retrieval_ms": 5.682,
     "retrieved_ids": [
       "mars:1476",
       "mars:737",
@@ -2391,7 +2391,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.711,
+    "retrieval_ms": 5.791,
     "retrieved_ids": [
       "mars:1476",
       "mars:5158",
@@ -2411,7 +2411,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.268,
+    "retrieval_ms": 6.023,
     "retrieved_ids": [
       "mars:2213",
       "moon:3666",
@@ -2431,7 +2431,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.709,
+    "retrieval_ms": 6.543,
     "retrieved_ids": [
       "mars:2213",
       "mars:5158",
@@ -2451,7 +2451,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 5.576,
+    "retrieval_ms": 5.539,
     "retrieved_ids": [
       "mars:4423",
       "moon:2205",
@@ -2471,7 +2471,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 5.174,
+    "retrieval_ms": 5.336,
     "retrieved_ids": [
       "mars:5158",
       "mars:1476",
@@ -2491,7 +2491,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 5.069,
+    "retrieval_ms": 5.349,
     "retrieved_ids": [
       "mars:5158",
       "mars:1476",
@@ -2511,7 +2511,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.456,
+    "retrieval_ms": 5.492,
     "retrieved_ids": [
       "mars:4423",
       "mars:5158",
@@ -2531,7 +2531,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.642,
+    "retrieval_ms": 5.326,
     "retrieved_ids": [
       "mars:5894",
       "mars:5158",
@@ -2551,7 +2551,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 4.951,
+    "retrieval_ms": 4.934,
     "retrieved_ids": [
       "moon:0",
       "mars:2213",
@@ -2571,7 +2571,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.95,
+    "retrieval_ms": 6.047,
     "retrieved_ids": [
       "moon:0",
       "earth:2941",
@@ -2591,7 +2591,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.811,
+    "retrieval_ms": 6.147,
     "retrieved_ids": [
       "moon:2934",
       "moon:0",
@@ -2611,7 +2611,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.18,
+    "retrieval_ms": 6.005,
     "retrieved_ids": [
       "moon:731",
       "earth:2941",
@@ -2631,7 +2631,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.208,
+    "retrieval_ms": 5.96,
     "retrieved_ids": [
       "moon:731",
       "earth:2205",
@@ -2651,7 +2651,7 @@
     "top1": false,
     "recall_at_3": false,
     "reciprocal_rank": 0,
-    "retrieval_ms": 6.469,
+    "retrieval_ms": 6.41,
     "retrieved_ids": [
       "earth:2205",
       "moon:1466",
@@ -2671,7 +2671,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.269,
+    "retrieval_ms": 6.314,
     "retrieved_ids": [
       "earth:1469",
       "moon:1466",
@@ -2691,7 +2691,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.317,
+    "retrieval_ms": 7.396,
     "retrieved_ids": [
       "moon:2934",
       "moon:731",
@@ -2711,7 +2711,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.685,
+    "retrieval_ms": 5.693,
     "retrieved_ids": [
       "moon:3666",
       "earth:4419",
@@ -2731,7 +2731,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.817,
+    "retrieval_ms": 6.609,
     "retrieved_ids": [
       "moon:3666",
       "moon:2934",
@@ -2751,7 +2751,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.196,
+    "retrieval_ms": 6.312,
     "retrieved_ids": [
       "moon:4404",
       "moon:2934",
@@ -2771,7 +2771,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.202,
+    "retrieval_ms": 6.281,
     "retrieved_ids": [
       "moon:5134",
       "mars:5158",
@@ -2791,7 +2791,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 5.677,
+    "retrieval_ms": 5.808,
     "retrieved_ids": [
       "mars:5894",
       "moon:5134",
@@ -2811,7 +2811,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 15.307,
+    "retrieval_ms": 15.208,
     "retrieved_ids": [
       "earth:5887",
       "earth:5154",
@@ -2831,7 +2831,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.22,
+    "retrieval_ms": 11.429,
     "retrieved_ids": [
       "earth:1469",
       "earth:2205",
@@ -2851,7 +2851,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.431,
+    "retrieval_ms": 12.078,
     "retrieved_ids": [
       "earth:5154",
       "earth:3680",
@@ -2871,7 +2871,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.474,
+    "retrieval_ms": 11.99,
     "retrieved_ids": [
       "mars:2213",
       "moon:3666",
@@ -2891,7 +2891,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 9.949,
+    "retrieval_ms": 9.39,
     "retrieved_ids": [
       "mars:0",
       "mars:3686",
@@ -2911,7 +2911,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.488,
+    "retrieval_ms": 12.689,
     "retrieved_ids": [
       "mars:1476",
       "mars:5158",
@@ -2931,7 +2931,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 14.377,
+    "retrieval_ms": 14.635,
     "retrieved_ids": [
       "mars:5158",
       "mars:3686",
@@ -2951,7 +2951,7 @@
     "top1": false,
     "recall_at_3": false,
     "reciprocal_rank": 0,
-    "retrieval_ms": 14.123,
+    "retrieval_ms": 14.487,
     "retrieved_ids": [
       "moon:731",
       "earth:2941",
@@ -2971,7 +2971,7 @@
     "top1": false,
     "recall_at_3": false,
     "reciprocal_rank": 0,
-    "retrieval_ms": 12.727,
+    "retrieval_ms": 12.649,
     "retrieved_ids": [
       "earth:1469",
       "earth:2205",
@@ -2991,7 +2991,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 13.207,
+    "retrieval_ms": 13.25,
     "retrieved_ids": [
       "moon:3666",
       "moon:0",
@@ -3011,7 +3011,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.208,
+    "retrieval_ms": 6.198,
     "retrieved_ids": [
       "earth:0",
       "moon:0",
@@ -3031,7 +3031,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.073,
+    "retrieval_ms": 6.284,
     "retrieved_ids": [
       "earth:0",
       "earth:5154",
@@ -3051,7 +3051,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.81,
+    "retrieval_ms": 7.299,
     "retrieved_ids": [
       "earth:732",
       "earth:3680",
@@ -3071,7 +3071,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.913,
+    "retrieval_ms": 6.911,
     "retrieved_ids": [
       "earth:732",
       "moon:731",
@@ -3091,7 +3091,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.563,
+    "retrieval_ms": 6.044,
     "retrieved_ids": [
       "earth:732",
       "moon:1466",
@@ -3111,7 +3111,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.006,
+    "retrieval_ms": 5.951,
     "retrieved_ids": [
       "earth:732",
       "earth:1469",
@@ -3131,7 +3131,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.991,
+    "retrieval_ms": 5.907,
     "retrieved_ids": [
       "earth:1469",
       "mars:1476",
@@ -3151,7 +3151,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.4,
+    "retrieval_ms": 6.067,
     "retrieved_ids": [
       "earth:5154",
       "earth:1469",
@@ -3171,7 +3171,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.909,
+    "retrieval_ms": 5.708,
     "retrieved_ids": [
       "earth:5154",
       "earth:4419",
@@ -3191,7 +3191,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.983,
+    "retrieval_ms": 6.024,
     "retrieved_ids": [
       "earth:5154",
       "earth:5887",
@@ -3211,7 +3211,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.141,
+    "retrieval_ms": 5.659,
     "retrieved_ids": [
       "earth:5154",
       "earth:5887",
@@ -3231,7 +3231,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.719,
+    "retrieval_ms": 6.557,
     "retrieved_ids": [
       "earth:4419",
       "earth:3680",
@@ -3251,7 +3251,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.308,
+    "retrieval_ms": 7.349,
     "retrieved_ids": [
       "earth:5154",
       "earth:2941",
@@ -3271,7 +3271,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.697,
+    "retrieval_ms": 7.123,
     "retrieved_ids": [
       "mars:4423",
       "earth:5887",
@@ -3291,7 +3291,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 4.911,
+    "retrieval_ms": 4.648,
     "retrieved_ids": [
       "mars:4423",
       "mars:0",
@@ -3311,7 +3311,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.746,
+    "retrieval_ms": 6.659,
     "retrieved_ids": [
       "mars:3686",
       "mars:737",
@@ -3331,7 +3331,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.847,
+    "retrieval_ms": 6.47,
     "retrieved_ids": [
       "mars:737",
       "earth:732",
@@ -3351,7 +3351,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.715,
+    "retrieval_ms": 5.863,
     "retrieved_ids": [
       "mars:1476",
       "mars:737",
@@ -3371,7 +3371,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.003,
+    "retrieval_ms": 9.518,
     "retrieved_ids": [
       "mars:1476",
       "earth:1469",
@@ -3391,7 +3391,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.787,
+    "retrieval_ms": 5.901,
     "retrieved_ids": [
       "mars:1476",
       "mars:4423",
@@ -3411,7 +3411,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.303,
+    "retrieval_ms": 11.27,
     "retrieved_ids": [
       "mars:2213",
       "mars:4423",
@@ -3431,7 +3431,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.385,
+    "retrieval_ms": 8.33,
     "retrieved_ids": [
       "mars:2213",
       "mars:1476",
@@ -3451,7 +3451,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.819,
+    "retrieval_ms": 9.539,
     "retrieved_ids": [
       "mars:2948",
       "mars:1476",
@@ -3471,7 +3471,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 5.967,
+    "retrieval_ms": 7.373,
     "retrieved_ids": [
       "mars:5158",
       "mars:2213",
@@ -3491,7 +3491,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.514,
+    "retrieval_ms": 9.051,
     "retrieved_ids": [
       "mars:2213",
       "mars:5158",
@@ -3511,7 +3511,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.741,
+    "retrieval_ms": 7.624,
     "retrieved_ids": [
       "mars:4423",
       "mars:5158",
@@ -3531,7 +3531,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.384,
+    "retrieval_ms": 9.14,
     "retrieved_ids": [
       "mars:5894",
       "mars:5158",
@@ -3551,7 +3551,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.373,
+    "retrieval_ms": 7.33,
     "retrieved_ids": [
       "moon:0",
       "moon:3666",
@@ -3571,7 +3571,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.36,
+    "retrieval_ms": 9.573,
     "retrieved_ids": [
       "moon:0",
       "mars:2213",
@@ -3591,7 +3591,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.488,
+    "retrieval_ms": 9.737,
     "retrieved_ids": [
       "moon:0",
       "moon:3666",
@@ -3611,7 +3611,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.403,
+    "retrieval_ms": 9.201,
     "retrieved_ids": [
       "moon:731",
       "earth:732",
@@ -3631,7 +3631,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.317,
+    "retrieval_ms": 11.942,
     "retrieved_ids": [
       "moon:731",
       "earth:1469",
@@ -3651,7 +3651,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.509,
+    "retrieval_ms": 8.742,
     "retrieved_ids": [
       "moon:1466",
       "moon:731",
@@ -3671,7 +3671,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 6.466,
+    "retrieval_ms": 9.933,
     "retrieved_ids": [
       "earth:1469",
       "moon:1466",
@@ -3691,7 +3691,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 7.311,
+    "retrieval_ms": 9.368,
     "retrieved_ids": [
       "moon:2934",
       "moon:2205",
@@ -3711,7 +3711,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.826,
+    "retrieval_ms": 6.009,
     "retrieved_ids": [
       "moon:3666",
       "earth:3680",
@@ -3731,7 +3731,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.692,
+    "retrieval_ms": 7.599,
     "retrieved_ids": [
       "moon:3666",
       "moon:0",
@@ -3751,7 +3751,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.392,
+    "retrieval_ms": 6.709,
     "retrieved_ids": [
       "moon:4404",
       "moon:2205",
@@ -3771,7 +3771,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 6.395,
+    "retrieval_ms": 6.667,
     "retrieved_ids": [
       "moon:5134",
       "mars:5158",
@@ -3791,7 +3791,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 5.679,
+    "retrieval_ms": 6.154,
     "retrieved_ids": [
       "moon:5134",
       "mars:5894",
@@ -3811,7 +3811,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 15.588,
+    "retrieval_ms": 15.813,
     "retrieved_ids": [
       "earth:5154",
       "earth:5887",
@@ -3831,7 +3831,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 11.793,
+    "retrieval_ms": 11.977,
     "retrieved_ids": [
       "earth:1469",
       "moon:1466",
@@ -3851,7 +3851,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.341,
+    "retrieval_ms": 12.471,
     "retrieved_ids": [
       "earth:5154",
       "earth:4419",
@@ -3871,7 +3871,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 12.324,
+    "retrieval_ms": 12.338,
     "retrieved_ids": [
       "mars:2213",
       "moon:0",
@@ -3891,7 +3891,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 9.767,
+    "retrieval_ms": 9.783,
     "retrieved_ids": [
       "mars:0",
       "mars:4423",
@@ -3911,7 +3911,7 @@
     "top1": true,
     "recall_at_3": true,
     "reciprocal_rank": 1.0,
-    "retrieval_ms": 13.065,
+    "retrieval_ms": 12.907,
     "retrieved_ids": [
       "mars:1476",
       "mars:737",
@@ -3931,7 +3931,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 14.632,
+    "retrieval_ms": 14.544,
     "retrieved_ids": [
       "mars:5158",
       "mars:0",
@@ -3951,7 +3951,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.3333333333333333,
-    "retrieval_ms": 14.887,
+    "retrieval_ms": 14.779,
     "retrieved_ids": [
       "moon:731",
       "earth:2941",
@@ -3971,7 +3971,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 13.097,
+    "retrieval_ms": 13.026,
     "retrieved_ids": [
       "earth:1469",
       "moon:1466",
@@ -3991,7 +3991,7 @@
     "top1": false,
     "recall_at_3": true,
     "reciprocal_rank": 0.5,
-    "retrieval_ms": 13.546,
+    "retrieval_ms": 13.385,
     "retrieved_ids": [
       "moon:0",
       "moon:3666",

@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-08T06:44:50.303300+00:00",
+  "configuration": {
+    "size": 800,
+    "mode": "hybrid"
+  },
+  "initialization_seconds": 1.5736270999987028,
+  "planned_cases": 29,
+  "executed_cases": 29,
+  "structural_passes": 29,
+  "factual_cases": 19,
+  "factual_structural_passes": 19,
+  "negative_cases": 10,
+  "negative_passes": 10,
+  "provider_errors": 0,
+  "mean_successful_seconds": 5.456,
+  "cache": {
+    "question": "What is the origin of Earth's name?",
+    "original_seconds": 4.7841,
+    "repeat_seconds": 0.0008701000006112736,
+    "answer_unchanged": true,
+    "sources_unchanged": true
+  },
+  "semantic_correctness": "Requires manual review"
+}

@@ -1,8 +1,8 @@
 {
   "project": "DocuLens AI",
-  "status": "Assignment release candidate",
-  "created_utc": "2026-12-08T04:21:18.556278+00:00",
-  "file_count": 41,
+  "release": "Optimized Production Candidate",
+  "created_at": "2026-12-08T06:50:08.519020+00:00",
+  "file_count": 43,
   "files": [
     {
       "path": ".dockerignore",
@@ -71,18 +71,28 @@
     },
     {
       "path": "docs/evaluation.json",
-      "bytes": 97441,
-      "sha256": "2da79cce56a9d4177e3445534ce75e86b5d942a6d092f549b23f00365397949d"
+      "bytes": 97453,
+      "sha256": "bea9db0f716f046571fb00b66f23148affa1cd09de80ba62bdebfa59eb8fce9e"
     },
     {
       "path": "docs/evaluation_summary.json",
-      "bytes": 1810,
-      "sha256": "ff82e3a5594e617c03a5ea525590a5cd3ade6ee18d81b4290db1d1dbfe7cc2e8"
+      "bytes": 1835,
+      "sha256": "d91bdc71db5ff5e1ea51d668b838d449a2a7d7d194c7fd34f87149e4cc633272"
+    },
+    {
+      "path": "docs/final_acceptance_results.json",
+      "bytes": 42148,
+      "sha256": "e9c5764cccf935da5b089cdd27f8cad15c247dd8e870ced54996c26fc5b8f94a"
+    },
+    {
+      "path": "docs/final_acceptance_summary.json",
+      "bytes": 692,
+      "sha256": "abebae615e08ee4f8423c99b82c88b90b512021b65d95d934ab167841c527333"
     },
     {
       "path": "docs/FINAL_VERIFICATION.md",
-      "bytes": 742,
-      "sha256": "f803710744485c91156707be4d510bf11c0f689fcd73c7a4d46c0f38c50f6d87"
+      "bytes": 2781,
+      "sha256": "f55caad27c2fcc752ca24a5d8a2baf837d45e0fadb0fd60341744b16d44664cc"
     },
     {
       "path": "docs/paraphrase_diagnostics.json",
@@ -131,18 +141,18 @@
     },
     {
       "path": "rag.py",
-      "bytes": 10575,
-      "sha256": "3b894ebf05f47abc9357f6d834b7a224b6df7f28a9bca8acbf6ea2aed0251a8b"
+      "bytes": 10949,
+      "sha256": "db5e668252b284bc905bc9f04ecef737a41e30ee95c8d24f856cd08e137a062e"
     },
     {
       "path": "README.md",
-      "bytes": 5410,
-      "sha256": "9970db9532db355767debd878a04a29f6fa21cffeca4392be25ca2c866d76dee"
+      "bytes": 7449,
+      "sha256": "52e6f4edb2de5d1585a934a1193cd773d10d9e56a443f9c5e0a5fbf65d9664ef"
     },
     {
       "path": "reliability.py",
-      "bytes": 2242,
-      "sha256": "7c4415f366272157223da730f06f128994a75cf172de0fbb3d5b16d88d13ed57"
+      "bytes": 2822,
+      "sha256": "86b67063c0ac9606f3e3330bdba42a527e4fe9a3651b42f0942109305ea70eab"
     },
     {
       "path": "requirements-dev.txt",
@@ -209,13 +219,5 @@
       "bytes": 790,
       "sha256": "c3259797a3000148937e19c26c9a5c48bf46d6580c0befa50bf4482ec94129ca"
     }
-  ],
-  "verification": {
-    "offline_regression_tests": "Passed before packaging",
-    "document_integrity": "Passed before packaging",
-    "credential_pattern_scan": "Passed",
-    "configured_secret_scan": "Passed",
-    "docker_runtime": "Not verified",
-    "remote_ci": "Not verified"
-  }
+  ]
 }

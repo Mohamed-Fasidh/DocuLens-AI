@@ -1,4 +1,4 @@
-﻿import time
+import time
 import threading
 import copy
 from collections import OrderedDict
@@ -44,7 +44,14 @@ def retry_call(operation, attempts=3, sleeper=time.sleep):
 
     for attempt in range(attempts):
         try:
-            return operation()
+            started = time.perf_counter()
+            result = operation()
+            print(
+                f"[LLM PROVIDER] attempt={attempt + 1} "
+                f"elapsed={time.perf_counter() - started:.3f}s",
+                flush=True,
+            )
+            return result
 
         except Exception as exc:
             if not is_transient(exc):
@@ -55,7 +62,14 @@ def retry_call(operation, attempts=3, sleeper=time.sleep):
                     "Answer provider temporarily unavailable"
                 ) from exc
 
-            sleeper(min(2 ** attempt, 4))
+            delay = min(2 ** attempt, 4)
+            print(
+                f"[LLM RETRY] attempt={attempt + 1} "
+                f"error={type(exc).__name__} "
+                f"delay={delay}s",
+                flush=True,
+            )
+            sleeper(delay)
 
 
 class AnswerCache:

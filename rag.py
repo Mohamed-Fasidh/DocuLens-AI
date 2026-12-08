@@ -7,6 +7,28 @@ import time
 from pathlib import Path
 from functools import lru_cache
 
+
+@lru_cache(maxsize=1)
+def get_gemini_client():
+    from google import genai
+    from google.genai import types
+
+    started = time.perf_counter()
+
+    client = genai.Client(
+        api_key=os.environ["GEMINI_API_KEY"],
+        http_options=types.HttpOptions(timeout=45000),
+    )
+
+    print(
+        f"[LLM CLIENT] initialized in "
+        f"{time.perf_counter() - started:.3f}s",
+        flush=True,
+    )
+
+    return client
+
+
 ROOT = Path(__file__).resolve().parent
 REFUSAL = "I don't know from these documents"
 
@@ -189,7 +211,7 @@ class RAG:
             if os.getenv('LLM_PROVIDER', 'ollama') == 'gemini':
                 from google import genai
                 from google.genai import types
-                client = genai.Client(api_key=os.environ['GEMINI_API_KEY'], http_options=types.HttpOptions(timeout=45000))
+                client = get_gemini_client()
                 raw = client.models.generate_content(model=os.getenv('GEMINI_MODEL', 'gemini-2.5-flash'), contents=active_prompt, config=types.GenerateContentConfig(response_mime_type='application/json', temperature=0)).text
             else:
                 response = requests.post(os.getenv('OLLAMA_URL', 'http://localhost:11434') + '/api/generate', json={'model': os.getenv('OLLAMA_MODEL', 'qwen2.5:3b'), 'prompt': active_prompt, 'stream': False, 'format': 'json', 'options': {'temperature': 0}}, timeout=(5, 90))
