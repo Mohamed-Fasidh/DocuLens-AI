@@ -32,7 +32,7 @@ Answer or refusal.
 | Vector store | FAISS | Local exact similarity search |
 | Lexical search | BM25 | Complements semantic search |
 | Ranking | Reciprocal rank fusion | Combines retrieval signals |
-| Generation | Gemini or Ollama | Configurable generation |
+| Generation | Gemini or Ollama | Configurable hosted or local generation |
 | Testing | pytest | Repeatable offline tests |
 
 ## Installation
@@ -63,6 +63,25 @@ Subsequent runs reuse the model and vector index.
 ONNX is the default embedding backend.
 The optional Torch backend uses requirements-torch.txt.
 
+## Configuration details
+
+On Windows PowerShell, create the local configuration:
+
+    Copy-Item .env.example .env
+
+Use a provider you are authorized to access.
+For local inference, configure the Ollama provider
+and ensure the selected model is available.
+
+The tested hosted model was gemini-3.5-flash-lite.
+It was selected after successful provider availability
+and response latency comparisons.
+
+Provider credentials must remain outside version control.
+
+The first embedding model download requires internet access.
+Cached model files can be reused during later runs.
+
 ## Source documents
 
 | Document | Publisher | Source |
@@ -71,13 +90,15 @@ The optional Torch backend uses requirements-torch.txt.
 | mars.txt | NASA Science | https://science.nasa.gov/mars/facts/ |
 | moon.txt | NASA Science | https://science.nasa.gov/moon/facts/ |
 
+These documents were selected because they provide a small, consistent scientific corpus with clear facts suitable for multilingual retrieval, citation verification and unsupported-question testing.
+
 Source metadata and SHA-256 checksums are recorded
 in docs/sources.json.
 
 Review source reuse terms and third-party notices
 before publicly redistributing the corpus.
 
-## Development evaluation
+## Development evaluation (initial benchmark)
 
 The dataset contains 60 cases: 40 English factual,
 10 Tamil factual and 10 negative questions.
@@ -92,7 +113,7 @@ under four configurations.
 | 800 | dense | 74% | 94% | 7.53 ms |
 | 800 | hybrid | 78% | 100% | 7.62 ms |
 
-### Selected configuration
+### Initial selected configuration
 
 - Chunk size: 800 characters
 - Strategy: hybrid
@@ -111,19 +132,24 @@ generalization or generated-answer accuracy.
 
 ## Actual answer evaluation
 
-| Question | Observed answer summary | Correct |
+The following are actual generated answers from the
+final 800-character hybrid comparison report.
+
+| Question | Actual generated answer | Review result |
 |---|---|---|
-| What is the origin of Earth's name? | Germanic word meaning the ground | Yes |
-| Why does Mars appear red? | Iron oxidation and atmospheric dust | Yes |
-| What are the names of Mars' moons? (Tamil) | Phobos and Deimos | Yes |
+| What is the origin of Earth's name? | The name Earth originates from a Germanic word that simply means "the ground." | Correct |
+| Why does Mars appear red? | Mars appears red because iron minerals in the Martian dirt oxidize, or rust, causing the surface to look red. Additionally, dust gets kicked up into the atmosphere, which from a distance also makes the planet appear mostly red. | Correct |
+| What is the radius of Mars in kilometers? | The radius of Mars is 3,390 kilometers (2,106 miles). | Correct |
+| பூமியின் வளிமண்டலத்தில் நைட்ரஜன் எத்தனை சதவீதம் உள்ளது? | பூமியின் வளிமண்டலத்தில் 78% நைட்ரஜன் உள்ளது. | Correct |
 | What is the capital of France? | I don't know from these documents | Correct refusal |
-| What is the radius of Mars? | 3,390 kilometers | Yes |
 
-The first four results were reviewed after the final
-reliability upgrade. The fifth is from an earlier
-live acceptance run.
+Answers were reviewed against saved source evidence
+with AI assistance. Independent human review is pending.
 
-## Observed response latency
+Full evidence:
+[Comparison results](docs/chunk_comparison_results.json).
+
+## Historical response latency (earlier run)
 
 | Question | Latency |
 |---|---:|
@@ -173,7 +199,8 @@ Provider outages can increase response latency.
 - Three source document checksums passed.
 - Local Streamlit startup verified.
 - Four final-version live responses reviewed.
-- Docker and remote CI execution remain unverified.
+- Remote GitHub Actions passed for commit `255f546`.
+- Docker runtime verification remains pending.
 
 This is an internship assignment release candidate,
 not a certified production service.
@@ -288,3 +315,43 @@ environment and dependencies.
 Evidence:
 - [Comparison results](docs/chunk_comparison_results.json)
 - [Comparison summary](docs/chunk_comparison_summary.json)
+
+## Final submission summary
+
+| Verification | Final recorded result |
+|---|---|
+| Offline regression tests | 54/54 |
+| Source document integrity | 3/3 |
+| Development retrieval Recall@3 | 50/50 |
+| Final live structural acceptance | 29/29 |
+| Direct chunk comparison | 30/30 |
+| Reviewed factual comparison answers | 24/24 |
+| Correct comparison refusals | 6/6 |
+| Selected chunk size | 800 characters |
+| Selected retrieval mode | Hybrid |
+
+These results describe the recorded development
+and acceptance evaluations, not universal accuracy.
+
+## Continuous integration
+
+[![DocuLens CI](https://github.com/Mohamed-Fasidh/DocuLens-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Mohamed-Fasidh/DocuLens-AI/actions)
+
+The workflow checks dependencies, Python compilation,
+regression tests and document integrity.
+
+## Demonstration
+
+The demonstration covers English and Tamil questions,
+exact source citations, unsupported-question refusal,
+and the chunk-size evaluation.
+
+The video link is supplied with the assignment submission.
+
+## Assignment scope
+
+This repository implements the required Mini Document
+Q&A Assistant and both bonus tasks.
+
+It is an evaluated internship assignment, not a
+certified production service.
