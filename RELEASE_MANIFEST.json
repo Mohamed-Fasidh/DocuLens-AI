@@ -1,8 +1,8 @@
 {
   "project": "DocuLens AI",
-  "release": "Optimized Production Candidate",
-  "created_at": "2026-12-08T06:50:08.519020+00:00",
-  "file_count": 43,
+  "release": "Final Bonus Submission",
+  "created_at": "2026-12-08T11:13:30.552268+00:00",
+  "file_count": 46,
   "files": [
     {
       "path": ".dockerignore",
@@ -30,6 +30,16 @@
       "sha256": "c8d7a927a84cd35ed14f51869e02db2942e9ad0d1297707923894da32af2cc87"
     },
     {
+      "path": "Dockerfile",
+      "bytes": 790,
+      "sha256": "fd5ec2bab2b1ebb12948f949e3733faed9cb03506030e6c97d15680fb0a610c1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9416,
+      "sha256": "9313d7c8547b006a3660ebf9cb99adaf7a5f429e836f17939aff629762548d09"
+    },
+    {
       "path": "app.py",
       "bytes": 15122,
       "sha256": "819e799aea1169daad9827637b5e4eee1eec8d50ffb17df66a887ed771735176"
@@ -50,9 +60,14 @@
       "sha256": "cb2c35a79cafc799c3b261b9fdb12352682fcd727b013f4dbc9de4897accb480"
     },
     {
-      "path": "Dockerfile",
-      "bytes": 790,
-      "sha256": "fd5ec2bab2b1ebb12948f949e3733faed9cb03506030e6c97d15680fb0a610c1"
+      "path": "docs/DEMO_VIDEO_SCRIPT.md",
+      "bytes": 436,
+      "sha256": "d70e316b0c8098455ae2905cf02ef08b64ba91e844671882effaa36470032860"
+    },
+    {
+      "path": "docs/FINAL_VERIFICATION.md",
+      "bytes": 4738,
+      "sha256": "bc44616c8635a8a575ea641676f06103d2ed2fac6253366abe85807f5405183a"
     },
     {
       "path": "docs/acceptance_results.json",
@@ -65,9 +80,14 @@
       "sha256": "614900864f91bfd1e5d8ee058259e2b6f309f70ddba034dbf55d3557e6b22a1c"
     },
     {
-      "path": "docs/DEMO_VIDEO_SCRIPT.md",
-      "bytes": 436,
-      "sha256": "d70e316b0c8098455ae2905cf02ef08b64ba91e844671882effaa36470032860"
+      "path": "docs/chunk_comparison_results.json",
+      "bytes": 44725,
+      "sha256": "3e5785c4f85ccb8caf940ed2960474463166582408f8f8412d0a06b48ac4ea03"
+    },
+    {
+      "path": "docs/chunk_comparison_summary.json",
+      "bytes": 1339,
+      "sha256": "4e2729d975d5d339dd6eafeb4418a3e776c822111ede472d62235006b642e1d1"
     },
     {
       "path": "docs/evaluation.json",
@@ -88,11 +108,6 @@
       "path": "docs/final_acceptance_summary.json",
       "bytes": 692,
       "sha256": "abebae615e08ee4f8423c99b82c88b90b512021b65d95d934ab167841c527333"
-    },
-    {
-      "path": "docs/FINAL_VERIFICATION.md",
-      "bytes": 2781,
-      "sha256": "f55caad27c2fcc752ca24a5d8a2baf837d45e0fadb0fd60341744b16d44664cc"
     },
     {
       "path": "docs/paraphrase_diagnostics.json",
@@ -145,11 +160,6 @@
       "sha256": "db5e668252b284bc905bc9f04ecef737a41e30ee95c8d24f856cd08e137a062e"
     },
     {
-      "path": "README.md",
-      "bytes": 7449,
-      "sha256": "52e6f4edb2de5d1585a934a1193cd773d10d9e56a443f9c5e0a5fbf65d9664ef"
-    },
-    {
       "path": "reliability.py",
       "bytes": 2822,
       "sha256": "86b67063c0ac9606f3e3330bdba42a527e4fe9a3651b42f0942109305ea70eab"
@@ -173,6 +183,11 @@
       "path": "scripts/acceptance_test.py",
       "bytes": 7251,
       "sha256": "9576748171d27f40b231f6a4e8d516b7a98111f42c8c4283e7819b5c268aed28"
+    },
+    {
+      "path": "scripts/compare_chunk_answers.py",
+      "bytes": 8566,
+      "sha256": "c75852871b1305bf5f734de81981cad48c627d63bfb340c594d3821f67288faf"
     },
     {
       "path": "scripts/ingest_documents.py",

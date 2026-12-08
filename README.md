@@ -242,3 +242,49 @@ production latency or isolated causal effects.
 - docs/evaluation.json
 - docs/final_acceptance_summary.json
 - docs/final_acceptance_results.json
+
+## Direct Chunk-Size Answer Comparison
+
+The same 15 development questions were evaluated using
+300-character and 800-character chunks with hybrid retrieval,
+the same embedding model and LLM, and a top-three evidence limit.
+
+The dataset included nine English factual questions,
+three Tamil factual questions and three unsupported questions.
+
+| Metric | 300 characters | 800 characters |
+|---|---:|---:|
+| Factual answer correctness | 12/12 | 12/12 |
+| Source-grounded answers | 12/12 | 12/12 |
+| Exact citation validation | 12/12 | 12/12 |
+| Structural validation | 15/15 | 15/15 |
+| Literal expected evidence coverage | 91.67% | 100% |
+| Correct unsupported refusals | 3/3 | 3/3 |
+| Mean response latency | 5.3968 s | 1.4913 s |
+| Median response latency | 1.6318 s | 1.1049 s |
+| Development Recall@3 | 98% | 100% |
+
+**Conclusion:** Both configurations tied on factual correctness.
+The 800-character hybrid configuration remains the default
+because of higher development retrieval recall, complete literal
+evidence coverage and lower observed response latency.
+
+**Evidence mismatch:** The 300-character configuration correctly
+answered Q015 using evidence containing "oxidization" rather
+than the expected literal keyword "oxidize". This was a
+keyword-matching limitation, not an incorrect answer.
+
+**Limitations:** The questions came from the development dataset.
+Semantic review was AI-assisted, not independently human-verified.
+The initial run experienced a provider interruption and was resumed.
+Provider variability and retries may influence measured latency.
+The observed 72.37% mean latency reduction cannot be attributed
+solely to chunk size.
+
+**Reproduction:** From the project root, run
+`python -m scripts.compare_chunk_answers` with the configured
+environment and dependencies.
+
+Evidence:
+- [Comparison results](docs/chunk_comparison_results.json)
+- [Comparison summary](docs/chunk_comparison_summary.json)

@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_size": 300,
+    "questions": 15,
+    "structural_passes": 15,
+    "factual_cases": 12,
+    "factual_structural_passes": 12,
+    "exact_citation_passes": 12,
+    "expected_evidence_passes": 11,
+    "correct_refusals": 3,
+    "mean_response_seconds": 5.3968,
+    "median_response_seconds": 1.6318,
+    "provider_errors": 0,
+    "semantic_correctness": "12/12 factual answers supported in AI-assisted review",
+    "reviewed_factual_correct": 12,
+    "reviewed_source_grounded": 12,
+    "reviewed_correct_refusals": 3,
+    "independent_human_review": false,
+    "initial_provider_interruption": true,
+    "resumed_evaluation": true
+  },
+  {
+    "chunk_size": 800,
+    "questions": 15,
+    "structural_passes": 15,
+    "factual_cases": 12,
+    "factual_structural_passes": 12,
+    "exact_citation_passes": 12,
+    "expected_evidence_passes": 12,
+    "correct_refusals": 3,
+    "mean_response_seconds": 1.4913,
+    "median_response_seconds": 1.1049,
+    "provider_errors": 0,
+    "semantic_correctness": "12/12 factual answers supported in AI-assisted review",
+    "reviewed_factual_correct": 12,
+    "reviewed_source_grounded": 12,
+    "reviewed_correct_refusals": 3,
+    "independent_human_review": false,
+    "initial_provider_interruption": true,
+    "resumed_evaluation": true
+  }
+]
